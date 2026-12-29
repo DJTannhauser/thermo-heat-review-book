@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>工程热力学与传热学 · 交互式复习全书（325 题精编）</title>
+  <style>
+/*__INLINE_CSS__*/
+  </style>
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Sidebar Book TOC -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <div class="book-brand" onclick="APP.setMode('overview')">
+          <div class="book-monogram">热</div>
+          <div class="book-title-wrap">
+            <h1>工程热力学与传热学</h1>
+            <p>INTERACTIVE REVIEW · 325 Q</p>
+          </div>
+        </div>
+        <div class="overall-progress">
+          <div class="overall-progress-meta">
+            <span id="overall-count">0 / 325 已掌握</span>
+            <span id="overall-pct">0%</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" id="overall-bar" style="width:0%"></div>
+          </div>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav" id="sidebar-nav" aria-label="章节目录"></nav>
+
+      <div class="sidebar-footer">
+        <button class="btn btn-sm" onclick="APP.exportBackup()" title="导出学习进度 JSON 备份">导出进度</button>
+        <label class="btn btn-sm" style="cursor:pointer;" title="导入学习进度 JSON 备份">
+          导入进度
+          <input type="file" accept="application/json" style="display:none" onchange="APP.importBackup(event)">
+        </label>
+        <button class="btn btn-sm btn-icon" onclick="window.print()" title="打印或另存为 PDF 讲义">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 3 18 3 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="7"/></svg>
+        </button>
+      </div>
+    </aside>
+
+    <div class="sidebar-overlay" id="sidebar-overlay" onclick="APP.closeMobileSidebar()"></div>
+
+    <!-- Main Workspace -->
+    <div class="main-wrap">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="btn btn-icon menu-toggle" onclick="APP.toggleMobileSidebar()" aria-label="打开章节目录">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+          </button>
+          <div class="mode-tabs" role="tablist">
+            <button class="mode-tab" data-mode="overview" onclick="APP.setMode('overview')">总览</button>
+            <button class="mode-tab" data-mode="book" onclick="APP.setMode('book')">章节精读</button>
+            <button class="mode-tab" data-mode="practice" onclick="APP.setMode('practice')">沉浸刷题</button>
+            <button class="mode-tab" data-mode="notebook" onclick="APP.setMode('notebook')">
+              错题收藏 <span class="tab-badge" id="topbar-wrong-badge" style="display:none">0</span>
+            </button>
+            <button class="mode-tab" data-mode="exam" onclick="APP.setMode('exam')">模拟考</button>
+          </div>
+        </div>
+
+        <div class="topbar-right">
+          <div class="search-box">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.2" y2="16.2"/></svg>
+            <input id="global-search" class="search-input" type="search" placeholder="搜题号 #89 或关键词..." oninput="APP.onSearchInput(this.value)">
+            <kbd class="search-kbd">/</kbd>
+          </div>
+          <button class="btn btn-icon" onclick="APP.toggleShortcutsModal(true)" title="键盘快捷键说明 (?)">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="6" y1="9" x2="6.01" y2="9"/><line x1="10" y1="9" x2="10.01" y2="9"/><line x1="14" y1="9" x2="14.01" y2="9"/><line x1="18" y1="9" x2="18.01" y2="9"/><line x1="8" y1="15" x2="16" y2="15"/></svg>
+          </button>
+          <button class="btn btn-icon" id="theme-toggle-btn" onclick="APP.toggleTheme()" title="切换浅色/夜间暗色模式 (D)"></button>
+        </div>
+      </header>
+
+      <main class="content-area" id="content-area"></main>
+    </div>
+  </div>
+
+  <!-- Keyboard Shortcuts Modal -->
+  <div class="modal-backdrop" id="shortcuts-modal" onclick="if(event.target===this) APP.toggleShortcutsModal(false)">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3>键盘快捷键</h3>
+        <button class="btn btn-sm" onclick="APP.toggleShortcutsModal(false)">关闭</button>
+      </div>
+      <div class="shortcut-row"><span>聚焦全局搜索框</span><span><kbd>/</kbd></span></div>
+      <div class="shortcut-row"><span>切换浅色 / 夜间护眼暗色</span><span><kbd>D</kbd></span></div>
+      <div class="shortcut-row"><span>沉浸刷题：上一题 / 下一题</span><span><kbd>J</kbd> / <kbd>K</kbd> 或 <kbd>←</kbd> / <kbd>→</kbd></span></div>
+      <div class="shortcut-row"><span>沉浸刷题：快速选择 A–D / 对错</span><span><kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> <kbd>4</kbd></span></div>
+      <div class="shortcut-row"><span>沉浸刷题：展开或收起解析</span><span><kbd>Space</kbd></span></div>
+      <div class="shortcut-row"><span>沉浸刷题：收藏或取消收藏本题</span><span><kbd>S</kbd></span></div>
+      <div class="shortcut-row"><span>打开 / 关闭快捷键窗口</span><span><kbd>?</kbd> / <kbd>Esc</kbd></span></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+const BOOK_DATA = /*__INLINE_DATA__*/;
+/*__INLINE_DIAGRAMS__*/
+/*__INLINE_APP__*/
+  </script>
+</body>
+</html>

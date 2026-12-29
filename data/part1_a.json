@@ -1,0 +1,803 @@
+[
+  {
+    "id": 1,
+    "chapterId": "ch01",
+    "type": "fill",
+    "stem": "工程热力学研究____与____之间相互转换的规律。",
+    "blanks": ["热能", "机械能"],
+    "answer": "热能；机械能",
+    "explanation": "工程热力学以热力学第一、第二定律为基础，核心研究热能与机械能之间相互转换的规律及提高能量利用效率的途径。"
+  },
+  {
+    "id": 2,
+    "chapterId": "ch01",
+    "type": "fill",
+    "stem": "为了便于研究与分析问题，将所要研究的对象与周围环境分隔开来，这种人为分隔出来的研究对象称为____，简称____。",
+    "blanks": ["热力系统（热力学系统）", "系统（系）"],
+    "answer": "热力系统（热力学系统）；系统（系）",
+    "explanation": "被边界所包围、作为研究对象的宏观物体或空间区域称为热力系统，简称系统；系统以外与之相互作用的周围物体称为外界（环境）。"
+  },
+  {
+    "id": 3,
+    "chapterId": "ch01",
+    "type": "fill",
+    "stem": "闭口系统是系统与外界之间没有____交换的系统。",
+    "blanks": ["质量（物质）"],
+    "answer": "质量（物质）",
+    "explanation": "闭口系统又称控制质量，系统内工质质量恒定，但允许与外界发生热量和功的能量交换。"
+  },
+  {
+    "id": 4,
+    "chapterId": "ch01",
+    "type": "fill",
+    "stem": "开口系统是系统与外界之间有____交换的系统。",
+    "blanks": ["质量（物质）"],
+    "answer": "质量（物质）",
+    "explanation": "开口系统又称控制体积，存在工质跨越边界进出系统，同时一般也伴随热量和功的交换。"
+  },
+  {
+    "id": 5,
+    "chapterId": "ch01",
+    "type": "fill",
+    "stem": "绝热系统是系统与外界之间没有____交换的系统。",
+    "blanks": ["热量"],
+    "answer": "热量",
+    "explanation": "绝热系统的边界不允许热量通过（Q = 0），但仍可以有功的交换或质量交换。"
+  },
+  {
+    "id": 6,
+    "chapterId": "ch01",
+    "type": "fill",
+    "stem": "孤立系统是系统与外界之间不发生任何____传递和____交换的系统。",
+    "blanks": ["能量", "质量（物质）"],
+    "answer": "能量；质量（物质）",
+    "explanation": "孤立系统与外界既无质量交换，也无热量与功等任何形式的能量传递，是完全与外界隔绝的理想化系统。"
+  },
+  {
+    "id": 7,
+    "chapterId": "ch01",
+    "type": "fill",
+    "stem": "状态参数是描述工质在某瞬间表现出来的宏观物理状况的物理量。状态参数是状态的函数，状态确定时，状态参数有唯一确定的值。工质状态变化时，状态参数的变化值仅与____、____状态相关，而与状态变化的过程无关。状态参数分为广延参数与强度参数，在 6 个状态参数中，强度参数有____。",
+    "blanks": ["初", "终", "压力（p）、温度（T）"],
+    "answer": "初；终；压力（p）、温度（T）",
+    "explanation": "在 6 个常用状态参数（p, V, T, U, H, S）中，压力 p 和温度 T 与质量无关、不具加和性，属于强度参数；体积 V、内能 U、焓 H、熵 S 与质量成正比，属于广延参数（注：单位质量的比参数 v、u、h、s 也具有强度量特征）。"
+  },
+  {
+    "id": 8,
+    "chapterId": "ch01",
+    "type": "fill",
+    "stem": "可逆过程：____。",
+    "blanks": ["系统经历一个热力过程后，能沿原路径逆向进行，使系统和外界同时完全恢复到初始状态而不留下任何永久性变化的过程"],
+    "answer": "系统经历一个热力过程后，能够沿原过程相反方向进行，使系统和外界同时完全恢复到初始状态而不留下任何变化的过程。",
+    "explanation": "可逆过程需同时满足准静态（无限缓慢、无势差）和无耗散（无摩擦、无涡流、无节流等）两个条件。"
+  },
+  {
+    "id": 9,
+    "chapterId": "ch01",
+    "type": "choice",
+    "stem": "内燃机动力装置的工质是____。",
+    "options": ["A. 燃气", "B. 蒸汽", "C. 燃油", "D. 水"],
+    "answer": "A",
+    "explanation": "内燃机中燃油在气缸内燃烧后生成的高温高压燃气膨胀推动活塞对外做功，因此工质是燃气（燃油只是燃料，蒸汽是汽轮机工质）。"
+  },
+  {
+    "id": 10,
+    "chapterId": "ch01",
+    "type": "choice",
+    "stem": "在热力学中，对所研究的对象取系统时，其边界是____。",
+    "options": ["A. 真实的", "B. 假想的", "C. 固定的或活动的", "D. A+B+C"],
+    "answer": "D",
+    "explanation": "系统边界根据分析需要人为划定，可以是真实器壁或假想截面，也可以是固定不动的或随活塞移动的活动边界。"
+  },
+  {
+    "id": 11,
+    "chapterId": "ch01",
+    "type": "choice",
+    "stem": "封闭系统是指____的系统。",
+    "options": ["A. 与外界没有物质交换", "B. 与外界没有热量交换", "C. 与外界既没有物质交换也没有热量交换", "D. 与外界没有功的交换"],
+    "answer": "A",
+    "explanation": "封闭系统（闭口系统）的唯一判据是系统与外界之间没有质量（物质）交换。"
+  },
+  {
+    "id": 12,
+    "chapterId": "ch01",
+    "type": "choice",
+    "stem": "下列____与外界肯定没有能量交换。",
+    "options": ["A. 绝热系统", "B. 孤立系统", "C. 闭口系统", "D. 开口系统"],
+    "answer": "B",
+    "explanation": "孤立系统与外界既无物质交换也无任何能量（热、功）交换；绝热系统无热交换但可有功交换。"
+  },
+  {
+    "id": 13,
+    "chapterId": "ch01",
+    "type": "choice",
+    "stem": "工质的热力状态参数中，可直接测量的参数是____。",
+    "options": ["A. 压力", "B. 内能（热力学能）", "C. 焓", "D. 熵"],
+    "answer": "A",
+    "explanation": "压力 p、温度 T、比容 v 是三个基本状态参数，可直接测量；内能、焓、熵是导出状态参数，不能直接测量。"
+  },
+  {
+    "id": 14,
+    "chapterId": "ch01",
+    "type": "choice",
+    "stem": "热力学平衡态是指系统同时处于____平衡和____平衡。",
+    "options": ["A. 质量/压力", "B. 温度/质量", "C. 压力/质量", "D. 温度/压力"],
+    "answer": "D",
+    "explanation": "对简单可压缩系统，热力学平衡态要求系统内部及与外界同时达到热平衡（温度均匀）与力平衡（压力平衡）。"
+  },
+  {
+    "id": 15,
+    "chapterId": "ch01",
+    "type": "choice",
+    "stem": "比容（比体积）与____互为倒数。",
+    "options": ["A. 质量", "B. 压力", "C. 体积", "D. 密度"],
+    "answer": "D",
+    "explanation": "比体积 v = V/m，密度 ρ = m/V，因此 v = 1/ρ。"
+  },
+  {
+    "id": 16,
+    "chapterId": "ch01",
+    "type": "choice",
+    "stem": "热量____状态参数，压力____状态参数。",
+    "options": ["A. 是/不是", "B. 不是/是", "C. 是/是", "D. 不是/不是"],
+    "answer": "B",
+    "explanation": "热量是依赖路径的过程量，不是状态参数；压力是基本状态参数。"
+  },
+  {
+    "id": 17,
+    "chapterId": "ch01",
+    "type": "choice",
+    "stem": "10°C 化为其它温标，下列答案正确的是____。",
+    "options": ["A. 10°C=43.8°F=285.15K", "B. 10°C=50°F=283.15K", "C. 10°C=40.2°F=283.15K", "D. 10°C=42°F=288.15K"],
+    "answer": "B",
+    "explanation": "华氏温度 t<sub>F</sub> = 1.8×10 + 32 = 50°F；热力学温度 T = 10 + 273.15 = 283.15 K。"
+  },
+  {
+    "id": 18,
+    "chapterId": "ch01",
+    "type": "choice",
+    "stem": "若大气压力为 0.1 MPa，容器内的压力比大气压力高 0.004 MPa，则容器内的____。",
+    "options": ["A. 表压力为 0.096MPa", "B. 绝对压力为 0.096MPa", "C. 真空度为 0.104MPa", "D. 绝对压力为 0.104MPa"],
+    "answer": "D",
+    "explanation": "高于大气压时表压力 p<sub>g</sub> = 0.004 MPa，绝对压力 p = p<sub>b</sub> + p<sub>g</sub> = 0.1 + 0.004 = 0.104 MPa。"
+  },
+  {
+    "id": 19,
+    "chapterId": "ch01",
+    "type": "choice",
+    "stem": "系统进行了一个过程后，如能使____沿着与原过程相反的方向恢复初态，则这样的过程为可逆过程。",
+    "options": ["A. 系统", "B. 外界", "C. 系统和外界", "D. 系统或外界"],
+    "answer": "C",
+    "explanation": "可逆过程必须使系统和外界同时恢复初态，仅系统复原而外界留下变化属于不可逆过程。"
+  },
+  {
+    "id": 20,
+    "chapterId": "ch01",
+    "type": "choice",
+    "stem": "下列哪项是强度参数？",
+    "options": ["A. 体积", "B. 内能", "C. 压力", "D. 焓"],
+    "answer": "C",
+    "explanation": "压力与系统质量无关、不具加和性，是强度参数；总体积 V、总内能 U、总焓 H 均为广延参数。"
+  },
+  {
+    "id": 21,
+    "chapterId": "ch01",
+    "type": "choice",
+    "stem": "闭口系统与外界没有下列哪种交换？",
+    "options": ["A. 质量", "B. 热量", "C. 功", "D. 能量"],
+    "answer": "A",
+    "explanation": "闭口系统无质量跨越边界，但可与外界交换热量和功。"
+  },
+  {
+    "id": 22,
+    "chapterId": "ch01",
+    "type": "choice",
+    "stem": "下列哪项不是状态参数？",
+    "options": ["A. 温度", "B. 压力", "C. 热量", "D. 比容"],
+    "answer": "C",
+    "explanation": "热量是系统与外界通过温差传递的能量，与具体过程有关，属于过程量。"
+  },
+  {
+    "id": 23,
+    "chapterId": "ch01",
+    "type": "choice",
+    "stem": "可逆过程是指：",
+    "options": ["A. 可以反向进行的过程", "B. 系统和外界都能恢复到初态的过程", "C. 没有摩擦的过程", "D. 理想过程"],
+    "answer": "B",
+    "explanation": "可逆过程的定义是过程逆向进行后系统和外界都能恢复初态；仅能反向进行或仅无摩擦（若存在有限温差传热仍不可逆）均不充分。"
+  },
+  {
+    "id": 24,
+    "chapterId": "ch01",
+    "type": "choice",
+    "stem": "下列哪项是广延参数？",
+    "options": ["A. 温度", "B. 压力", "C. 密度", "D. 体积"],
+    "answer": "D",
+    "explanation": "总体积与系统质量成正比、具加和性，是广延参数；温度、压力、密度均为强度参数。"
+  },
+  {
+    "id": 25,
+    "chapterId": "ch01",
+    "type": "choice",
+    "stem": "绝热系统中，系统与外界没有：",
+    "options": ["A. 质量交换", "B. 功交换", "C. 热量交换", "D. 能量交换"],
+    "answer": "C",
+    "explanation": "绝热系统定义即系统与外界无热量交换（Q = 0）。"
+  },
+  {
+    "id": 26,
+    "chapterId": "ch01",
+    "type": "choice",
+    "stem": "下列哪项是状态参数？",
+    "options": ["A. 功", "B. 热量", "C. 熵", "D. 功率"],
+    "answer": "C",
+    "explanation": "熵是导出状态参数；功、热量、功率均不是状态参数。"
+  },
+  {
+    "id": 27,
+    "chapterId": "ch01",
+    "type": "choice",
+    "stem": "热力学平衡态包括：",
+    "options": ["A. 温度和压力平衡", "B. 质量和能量平衡", "C. 熵平衡", "D. 所有状态参数均匀"],
+    "answer": "A",
+    "explanation": "热力学平衡态要求系统同时达到热平衡（温度均匀一致）与力平衡（压力平衡）。注意对气液两相平衡系，饱和水与饱和汽密度并不相同，故 D 项表述不如 A 准确。"
+  },
+  {
+    "id": 28,
+    "chapterId": "ch01",
+    "type": "choice",
+    "stem": "比容的倒数是：",
+    "options": ["A. 压力", "B. 密度", "C. 体积", "D. 质量"],
+    "answer": "B",
+    "explanation": "1 / v = m / V = ρ（密度）。"
+  },
+  {
+    "id": 29,
+    "chapterId": "ch01",
+    "type": "choice",
+    "stem": "热量是：",
+    "options": ["A. 状态参数", "B. 过程量", "C. 广延参数", "D. 强度参数"],
+    "answer": "B",
+    "explanation": "热量是热力过程中因温差跨越边界传递的能量，取决于路径，是典型的过程量。"
+  },
+  {
+    "id": 30,
+    "chapterId": "ch01",
+    "type": "choice",
+    "stem": "下列哪项属于可逆过程的条件？",
+    "options": ["A. 有摩擦", "B. 无限缓慢", "C. 有温差传热", "D. 有质量交换"],
+    "answer": "B",
+    "explanation": "可逆过程必须是无限缓慢进行的准静态过程且无耗散效应；摩擦和有限温差传热都是导致不可逆性的根源。"
+  },
+  {
+    "id": 31,
+    "chapterId": "ch01",
+    "type": "choice",
+    "stem": "系统进行一个过程后，若能使系统和外界都恢复初态，则该过程是：",
+    "options": ["A. 可逆过程", "B. 不可逆过程", "C. 绝热过程", "D. 等温过程"],
+    "answer": "A",
+    "explanation": "这是可逆过程的标准定义。"
+  },
+  {
+    "id": 32,
+    "chapterId": "ch01",
+    "type": "choice",
+    "stem": "下列哪项是开口系统的特点？",
+    "options": ["A. 质量不变", "B. 与外界有质量交换", "C. 与外界无能量交换", "D. 与外界无功交换"],
+    "answer": "B",
+    "explanation": "开口系统与外界之间存在工质（质量）的进出交换。"
+  },
+  {
+    "id": 33,
+    "chapterId": "ch01",
+    "type": "choice",
+    "stem": "若系统与外界无任何相互作用，则该系统是：",
+    "options": ["A. 闭口系统", "B. 开口系统", "C. 绝热系统", "D. 孤立系统"],
+    "answer": "D",
+    "explanation": "无任何物质与能量相互作用的系统称为孤立系统。"
+  },
+  {
+    "id": 34,
+    "chapterId": "ch01",
+    "type": "choice",
+    "stem": "系统与外界之间没有质量交换的系统称为（ ）。",
+    "options": ["A. 绝热系统", "B. 孤立系统", "C. 闭口系统", "D. 开口系统"],
+    "answer": "C",
+    "explanation": "按有无质量交换划分为闭口系统与开口系统，无质量交换即闭口系统。"
+  },
+  {
+    "id": 35,
+    "chapterId": "ch01",
+    "type": "choice",
+    "stem": "开口系统是指____的系统。",
+    "options": ["A. 与外界有物质交换", "B. 与外界有热量交换", "C. 与外界有物质交换没有热量交换", "D. 与外界有功的交换"],
+    "answer": "A",
+    "explanation": "开口系统的核心判据是系统与外界存在物质（质量）交换。"
+  },
+  {
+    "id": 36,
+    "chapterId": "ch01",
+    "type": "choice",
+    "stem": "孤立系统是指____的系统。",
+    "options": ["A. 与外界没有物质交换", "B. 与外界没有热量交换", "C. 与外界没有功的交换", "D. A+B+C"],
+    "answer": "D",
+    "explanation": "孤立系统同时满足无物质交换、无热量交换、无功交换。"
+  },
+  {
+    "id": 37,
+    "chapterId": "ch01",
+    "type": "choice",
+    "stem": "下列____与外界肯定有质量交换。",
+    "options": ["A. 绝热系统", "B. 孤立系统", "C. 闭口系统", "D. 开口系统"],
+    "answer": "D",
+    "explanation": "只有开口系统按定义必然与外界存在质量交换。"
+  },
+  {
+    "id": 38,
+    "chapterId": "ch01",
+    "type": "choice",
+    "stem": "下列____与外界肯定没有质量交换但可能有热量交换。",
+    "options": ["A. 绝热系统", "B. 孤立系统", "C. 闭口系统", "D. 开口系统"],
+    "answer": "C",
+    "explanation": "闭口系统肯定没有质量交换，且边界允许透热；绝热和孤立系统都不能有热量交换。"
+  },
+  {
+    "id": 39,
+    "chapterId": "ch01",
+    "type": "choice",
+    "stem": "下列____与外界肯定没有热量交换但可能有质量交换。",
+    "options": ["A. 绝热系统", "B. 孤立系统", "C. 闭口系统", "D. 开口系统"],
+    "answer": "A",
+    "explanation": "绝热系统肯定没有热量交换，但可以是绝热开口系统（如绝热喷管、汽轮机），因而可能有质量交换。"
+  },
+  {
+    "id": 40,
+    "chapterId": "ch01",
+    "type": "choice",
+    "stem": "与外界没有热量交换的系统是绝热系统，同时它也可能是____。",
+    "options": ["A. 开口系统", "B. 闭口系统", "C. 孤立系统", "D. A+B+C"],
+    "answer": "D",
+    "explanation": "绝热条件仅限制 Q = 0，因此绝热系统既可以是绝热开口系、绝热闭口系，也可以是孤立系。"
+  },
+  {
+    "id": 41,
+    "chapterId": "ch01",
+    "type": "choice",
+    "stem": "与外界没有质量交换的系统是闭口系统，同时它也可能是____。",
+    "options": ["A. 开口系统", "B. 绝热系统", "C. 孤立系统", "D. B+C"],
+    "answer": "D",
+    "explanation": "闭口系统若同时无传热即为绝热闭口系，若再无功交换即为孤立系，但绝不可能是开口系。"
+  },
+  {
+    "id": 42,
+    "chapterId": "ch01",
+    "type": "choice",
+    "stem": "与外界有质量交换的系统是开口系统，同时它也可能是____。",
+    "options": ["A. 闭口系统", "B. 绝热系统", "C. 孤立系统", "D. B+C"],
+    "answer": "B",
+    "explanation": "有质量交换就不能是闭口或孤立系统，但可以无热量交换（即绝热开口系统）。"
+  },
+  {
+    "id": 43,
+    "chapterId": "ch01",
+    "type": "choice",
+    "stem": "与外界只发生功的交换的热力系统，不可能是____。",
+    "options": ["A. 闭口系统", "B. 绝热系统", "C. 开口系统", "D. B+C"],
+    "answer": "C",
+    "explanation": "易错辨析：“只发生功交换”说明无质量交换（故它是闭口系统）且无热量交换（故它也是绝热系统）；因此它不可能是有质量交换的开口系统。"
+  },
+  {
+    "id": 44,
+    "chapterId": "ch01",
+    "type": "choice",
+    "stem": "与外界只发生热量交换的热力系统，不可能是____。",
+    "options": ["A. 闭口系统", "B. 绝热系统", "C. 开口系统", "D. B+C"],
+    "answer": "D",
+    "explanation": "“只发生热量交换”说明有传热（不可能是绝热系统）且无质量交换（不可能是开口系统），它是刚性闭口系统，故选 B+C。"
+  },
+  {
+    "id": 45,
+    "chapterId": "ch01",
+    "type": "choice",
+    "stem": "内能（热力学能）____状态参数，绝热功____内能（热力学能）变化的度量，功____状态参数。",
+    "options": ["A. 是/是/不是", "B. 不是/是/不是", "C. 不是/是/是", "D. 不是/不是/是"],
+    "answer": "A",
+    "explanation": "内能是状态参数；在闭口绝热过程中 Q = 0，由热力学第一定律 W<sub>绝热</sub> = -ΔU，故绝热功仅取决于初终态，是内能变化的度量；但一般过程功不是状态参数。"
+  },
+  {
+    "id": 46,
+    "chapterId": "ch01",
+    "type": "choice",
+    "stem": "工质经过一个循环，又回到初态，其熵____。",
+    "options": ["A. 增加", "B. 减少", "C. 不变", "D. 变化不定"],
+    "answer": "C",
+    "explanation": "熵是状态参数，经任意循环回到初态后，∮ds = 0，熵值不变。"
+  },
+  {
+    "id": 47,
+    "chapterId": "ch01",
+    "type": "choice",
+    "stem": "工质经过一个循环，又回到初态，其内能（热力学能）____。",
+    "options": ["A. 增加", "B. 减少", "C. 不变", "D. 变化不定"],
+    "answer": "C",
+    "explanation": "内能是状态参数，循环一周回到初态后 ΔU = 0，保持不变。"
+  },
+  {
+    "id": 48,
+    "chapterId": "ch01",
+    "type": "choice",
+    "stem": "工质经过一个循环，又回到初态，其焓____。",
+    "options": ["A. 增加", "B. 减少", "C. 不变", "D. 变化不定"],
+    "answer": "C",
+    "explanation": "焓是状态参数，循环一周回到初态后 ΔH = 0，保持不变。"
+  },
+  {
+    "id": 49,
+    "chapterId": "ch01",
+    "type": "choice",
+    "stem": "工质经过一个循环，又回到初态，其温度____。",
+    "options": ["A. 增加", "B. 减少", "C. 不变", "D. 变化不定"],
+    "answer": "C",
+    "explanation": "温度是基本状态参数，循环回到初态后温度不变。"
+  },
+  {
+    "id": 50,
+    "chapterId": "ch01",
+    "type": "choice",
+    "stem": "工质经过一个循环，又回到初态，其值不变的是____。",
+    "options": ["A. 焓", "B. 功", "C. 热量", "D. A+B+C"],
+    "answer": "A",
+    "explanation": "焓是状态参数，经循环后不变；功和热量是过程量，循环净功与净热量通常不为零。"
+  },
+  {
+    "id": 51,
+    "chapterId": "ch01",
+    "type": "choice",
+    "stem": "功____状态参数，温度____状态参数。",
+    "options": ["A. 是/不是", "B. 不是/不是", "C. 是/是", "D. 不是/是"],
+    "answer": "D",
+    "explanation": "功是过程量（不是状态参数），温度是基本状态参数。"
+  },
+  {
+    "id": 52,
+    "chapterId": "ch01",
+    "type": "choice",
+    "stem": "若大气压力为 0.1 MPa，容器内的压力比大气压力低 0.004 MPa，则容器内的____。",
+    "options": ["A. 表压力为 0.096 MPa", "B. 绝对压力为 0.096 MPa", "C. 真空度为 0.104 MPa", "D. 表压力为 0.104 MPa"],
+    "answer": "B",
+    "explanation": "低于大气压时真空度 p<sub>v</sub> = 0.004 MPa，绝对压力 p = p<sub>b</sub> - p<sub>v</sub> = 0.1 - 0.004 = 0.096 MPa。"
+  },
+  {
+    "id": 53,
+    "chapterId": "ch01",
+    "type": "choice",
+    "stem": "如某阀门后的表压力为 0.5 个大气压，则该处的绝对压力应为____个大气压。",
+    "options": ["A. 5", "B. 1.5", "C. 0.4", "D. 0.5"],
+    "answer": "B",
+    "explanation": "绝对压力 p = p<sub>b</sub> + p<sub>g</sub> = 1 + 0.5 = 1.5 个大气压。"
+  },
+  {
+    "id": 54,
+    "chapterId": "ch01",
+    "type": "choice",
+    "stem": "若真空度为 0.2 个大气压，则该处的绝对压力应为____个大气压。",
+    "options": ["A. 2", "B. 1.2", "C. 0.8", "D. 0.2"],
+    "answer": "C",
+    "explanation": "绝对压力 p = p<sub>b</sub> - p<sub>v</sub> = 1 - 0.2 = 0.8 个大气压。"
+  },
+  {
+    "id": 55,
+    "chapterId": "ch01",
+    "type": "choice",
+    "stem": "若系统绝对压力为 1.2 个大气压，则该处的表压力应为____个大气压。",
+    "options": ["A. 2", "B. 1.2", "C. 0.8", "D. 0.2"],
+    "answer": "D",
+    "explanation": "表压力 p<sub>g</sub> = p - p<sub>b</sub> = 1.2 - 1 = 0.2 个大气压。"
+  },
+  {
+    "id": 56,
+    "chapterId": "ch01",
+    "type": "term",
+    "stem": "闭口系统与开口系统",
+    "answer": "<strong>含义：</strong><br>① <strong>闭口系统（控制质量）</strong>：与外界之间没有质量（物质）交换，但可以有能量（热、功）交换的热力系统。<br>② <strong>开口系统（控制体积）</strong>：与外界之间有质量（物质）交换，同时通常也有能量交换的热力系统。<br><strong>联系与区别：</strong>二者是按系统与外界是否存在质量交换所作的互斥分类；闭口系统内部质量恒定，开口系统内部质量可随进出流变化，稳定流动开口系统的分析可通过跟踪控制体积内的工质流完成。",
+    "explanation": "作答“说明各组概念的含义与联系”类题目时，务必分清定义、核心判据及两者间的互补/对比关系。"
+  },
+  {
+    "id": 57,
+    "chapterId": "ch01",
+    "type": "term",
+    "stem": "绝热系统与孤立系统",
+    "answer": "<strong>含义：</strong><br>① <strong>绝热系统</strong>：与外界之间没有热量交换（Q = 0）的系统，但仍允许有功的交换或质量交换。<br>② <strong>孤立系统</strong>：与外界之间既无任何能量（热量、功）传递，也无任何质量交换的系统。<br><strong>联系与区别：</strong>孤立系统必然是绝热系统（也是闭口系统），是绝热系统的特例；但绝热系统不一定是孤立系统（它可以是绝热闭口做功系或绝热开口系）。",
+    "explanation": "逻辑包含关系：孤立系统 ⊂ 绝热闭口系统 ⊂ 绝热系统。"
+  },
+  {
+    "id": 58,
+    "chapterId": "ch01",
+    "type": "term",
+    "stem": "状态参数与过程量",
+    "answer": "<strong>含义：</strong><br>① <strong>状态参数</strong>：描述系统在某一平衡状态下宏观热力特征的物理量（如 p、T、v、u、h、s），是状态的单值函数。<br>② <strong>过程量</strong>：仅在系统状态发生变化的过程中才出现的物理量，用于度量系统与外界间传递的能量（如热量 Q、功 W）。<br><strong>联系与区别：</strong>状态参数的变化量仅取决于初终态、与路径无关（数学上为全微分，循环积分 ∮dx = 0）；过程量依赖具体过程路径（非全微分，循环积分一般不为零）。两者通过热力学第一定律（如 Q = ΔU + W）相互关联。",
+    "explanation": "核心抓手：点函数（状态）vs 路径函数（过程），全微分 vs 非全微分。"
+  },
+  {
+    "id": 59,
+    "chapterId": "ch01",
+    "type": "term",
+    "stem": "可逆过程 与 不可逆过程",
+    "answer": "<strong>含义：</strong><br>① <strong>可逆过程</strong>：系统经历一热力过程后，能够沿原路径逆向进行，使系统和外界同时完全恢复到初始状态而不留下任何永久性变化的过程（需满足准静态且无摩擦等耗散）。<br>② <strong>不可逆过程</strong>：过程结束后，无论采用何种方式都不可能使系统和外界同时完全恢复初态的过程。<br><strong>联系与区别：</strong>自然界一切实际热力过程因存在摩擦、有限温差传热、节流、自由膨胀等耗散因素，均为不可逆过程；可逆过程是实际过程的理想极限，作为衡量实际过程完善程度的基准（熵产 S<sub>g</sub> = 0 对应可逆，S<sub>g</sub> > 0 对应不可逆）。",
+    "explanation": "注意不可逆不代表不能反向，而是反向后不能让系统与外界“同时”无痕复原。"
+  },
+  {
+    "id": 60,
+    "chapterId": "ch01",
+    "type": "short",
+    "stem": "状态参数与过程量的区别。",
+    "answer": "<strong>状态参数与过程量的核心区别体现在四个方面：</strong><br>1. <strong>物理意义不同</strong>：状态参数表征系统处于某一确定平衡态时的宏观属性（点函数）；过程量表征系统在状态变化过程中与外界交换的能量（路径函数），在某一孤立状态点上无意义。<br>2. <strong>对路径的依赖性不同</strong>：状态参数的变化量仅取决于初、终状态，与所经历的过程路径无关；过程量的数值严格取决于具体过程路径。<br>3. <strong>数学特征不同</strong>：状态参数的微小变化是全微分（记作 dp、dT、du、ds 等），其沿任意闭路循环的积分恒为零（∮dx = 0）；过程量的微元不是全微分（记作 δQ、δW），其循环积分一般不为零。<br>4. <strong>代表物理量不同</strong>：常见状态参数有压力 p、温度 T、比体积 v、热力学能 u、焓 h、熵 s；常见过程量有热量 Q 和功 W。",
+    "explanation": "从物理意义、路径依赖、数学性质（全微分与循环积分）、典型举例四点作答最稳妥。"
+  },
+  {
+    "id": 61,
+    "chapterId": "ch02",
+    "type": "fill",
+    "stem": "热力学能是分子运动的____和分子间____之和，即内能。",
+    "blanks": ["动能（内动能）", "位能（内位能/势能）"],
+    "answer": "动能（内动能）；位能（内位能/势能）",
+    "explanation": "工质内部微观粒子的热运动动能（取决于温度）与分子间相互作用位能（取决于分子间距/比容）之和称为热力学能。"
+  },
+  {
+    "id": 62,
+    "chapterId": "ch02",
+    "type": "fill",
+    "stem": "体积功是工质体积改变时所做的功，包括膨胀功和压缩功。膨胀功：系统膨胀，体积增大，系统对外做功，取____值。压缩功：系统被压缩，体积减小，外界对系统做功，取____值。____过程体积功可以用 p-v 图上过程曲线与____轴所围面积表示。",
+    "blanks": ["正", "负", "可逆", "v（横）"],
+    "answer": "正；负；可逆；v（横）",
+    "explanation": "热力学惯例：对外做功为正，消耗外界功为负。仅在可逆（准静态无摩擦）过程中 δw = p dv，p-v 图上曲线与 v 轴所围面积方才等于体积功。"
+  },
+  {
+    "id": 63,
+    "chapterId": "ch02",
+    "type": "fill",
+    "stem": "技术功与体积功之间的关系式为____，可逆过程技术功计算公式为____。",
+    "blanks": ["w<sub>t</sub> = w - Δ(pv)（或 δw<sub>t</sub> = δw - d(pv)）", "w<sub>t</sub> = -∫<sub>1</sub><sup>2</sup> v dp（或 δw<sub>t</sub> = -v dp）"],
+    "answer": "w<sub>t</sub> = w - Δ(pv)；w<sub>t</sub> = -∫<sub>1</sub><sup>2</sup> v dp",
+    "explanation": "开口系出口推力功 p<sub>2</sub>v<sub>2</sub> 与进口推力功 p<sub>1</sub>v<sub>1</sub> 之差为净推动功 Δ(pv)，故 w<sub>t</sub> = w - Δ(pv)；可逆时 δw<sub>t</sub> = p dv - d(pv) = -v dp。"
+  },
+  {
+    "id": 64,
+    "chapterId": "ch02",
+    "type": "fill",
+    "stem": "封闭系统热力学第一定律的表达式为____，其应用范围是任意工质任意过程。其中可逆过程的表达式为____。",
+    "blanks": ["Q = ΔU + W（或 q = Δu + w）", "q = Δu + ∫<sub>1</sub><sup>2</sup> p dv（或 δq = du + p dv）"],
+    "answer": "Q = ΔU + W（或 q = Δu + w）；q = Δu + ∫p dv（或 δq = du + p dv）",
+    "explanation": "将一般式中的 δw 替换为可逆体积功 p dv，即得闭口系可逆过程表达式。"
+  },
+  {
+    "id": 65,
+    "chapterId": "ch02",
+    "type": "fill",
+    "stem": "开口系统热力学第一定律的表达式为____，其应用范围是任意工质任意过程。",
+    "blanks": ["q = Δh + ½Δc<sup>2</sup> + gΔz + w<sub>s</sub>（或 q = Δh + w<sub>t</sub>）"],
+    "answer": "q = Δh + ½Δc<sup>2</sup> + gΔz + w<sub>s</sub>（即 q = Δh + w<sub>t</sub>）",
+    "explanation": "稳定流动开口系统能量方程中，w<sub>t</sub> = w<sub>s</sub> + ½Δc<sup>2</sup> + gΔz，适用于任意工质的任意稳定流动过程。"
+  },
+  {
+    "id": 66,
+    "chapterId": "ch02",
+    "type": "choice",
+    "stem": "热力学第一定律的实质是____。",
+    "options": ["A. 质量守恒定律", "B. 机械能守恒定律", "C. 能量转换和守恒定律", "D. 卡诺定理"],
+    "answer": "C",
+    "explanation": "热力学第一定律是包含热能与机械能在内的普遍能量转换与守恒定律。"
+  },
+  {
+    "id": 67,
+    "chapterId": "ch02",
+    "type": "choice",
+    "stem": "实际气体的内能（热力学能）是____和____的函数。",
+    "options": ["A. 温度/热量", "B. 温度/功", "C. 温度/熵", "D. 温度/比容（比体积）"],
+    "answer": "D",
+    "explanation": "实际气体分子间存在作用力，内动能取决于温度 T，内位能取决于分子间距即比体积 v，故 u = f(T, v)。"
+  },
+  {
+    "id": 68,
+    "chapterId": "ch02",
+    "type": "choice",
+    "stem": "在 p-V 图上，一个比容（比体积）减小的理想气体可逆过程线表示该过程是一个____过程。",
+    "options": ["A. 吸热", "B. 放热", "C. 对外做功", "D. 消耗外界功量"],
+    "answer": "D",
+    "explanation": "比容减小即 dv < 0，可逆过程体积功 w = ∫p dv < 0，说明外界对系统做功（消耗外界功量）；吸热还是放热无法单由 dv < 0 确定。"
+  },
+  {
+    "id": 69,
+    "chapterId": "ch02",
+    "type": "choice",
+    "stem": "在 T-S 图上，某熵增加的理想气体可逆过程线下的面积表示该过程中系统所____。",
+    "options": ["A. 吸收的热量", "B. 对外作的功量", "C. 放出的热量", "D. 消耗的外界功量"],
+    "answer": "A",
+    "explanation": "可逆过程 q = ∫T ds，熵增加即 ds > 0，故 q > 0，面积代表系统吸收的热量。"
+  },
+  {
+    "id": 70,
+    "chapterId": "ch02",
+    "type": "choice",
+    "stem": "工质状态变化，因其比容（比体积）变化而作的功称为____。",
+    "options": ["A. 内部功", "B. 推动功", "C. 技术功", "D. 体积功"],
+    "answer": "D",
+    "explanation": "因工质容积（比体积）膨胀或压缩而做的功称为体积功（膨胀功/压缩功）。"
+  },
+  {
+    "id": 71,
+    "chapterId": "ch02",
+    "type": "choice",
+    "stem": "热力学第一定律的本质是：",
+    "options": ["A. 质量守恒", "B. 能量守恒", "C. 熵增原理", "D. 理想气体状态方程"],
+    "answer": "B",
+    "explanation": "热力学第一定律本质上是热现象领域中的能量守恒与转换定律。"
+  },
+  {
+    "id": 72,
+    "chapterId": "ch02",
+    "type": "choice",
+    "stem": "在 p-V 图上，过程曲线与横轴围成的面积表示：",
+    "options": ["A. 热量", "B. 技术功", "C. 体积功", "D. 内能变化"],
+    "answer": "C",
+    "explanation": "可逆过程曲线在 p-V 图上与横轴（V 轴）围成的面积 ∫p dV 表示体积功；与纵轴（p 轴）围成的面积表示技术功。"
+  },
+  {
+    "id": 73,
+    "chapterId": "ch02",
+    "type": "choice",
+    "stem": "封闭系统热力学第一定律的表达式是：",
+    "options": ["A. Q=ΔU+W", "B. Q=W", "C. ΔU=Q-W", "D. Q=ΔH"],
+    "answer": "A",
+    "explanation": "教材标准规范写法为 Q = ΔU + W（选 A）。【题库勘误提示】数学上选项 C（ΔU = Q - W）与 A 等价，系原题库编校瑕疵，考试请优先选规范标准式 A。"
+  },
+  {
+    "id": 74,
+    "chapterId": "ch02",
+    "type": "choice",
+    "stem": "技术功与体积功的关系是：",
+    "options": ["A. W<sub>t</sub>=W+Δ(pv)", "B. W<sub>t</sub>=W-Δ(pv)", "C. W<sub>t</sub>=ΔU", "D. W<sub>t</sub>=Q"],
+    "answer": "B",
+    "explanation": "w<sub>t</sub> = w + p<sub>1</sub>v<sub>1</sub> - p<sub>2</sub>v<sub>2</sub> = w - (p<sub>2</sub>v<sub>2</sub> - p<sub>1</sub>v<sub>1</sub>) = w - Δ(pv)。"
+  },
+  {
+    "id": 75,
+    "chapterId": "ch02",
+    "type": "choice",
+    "stem": "热力学第一定律的实质是（ ）。",
+    "options": ["A. 质量守恒定律", "B. 能量守恒与转换定律", "C. 热力学第二定律", "D. 卡诺定理"],
+    "answer": "B",
+    "explanation": "即能量守恒与转换定律。"
+  },
+  {
+    "id": 76,
+    "chapterId": "ch02",
+    "type": "choice",
+    "stem": "在 T-s 图上，一个可逆过程曲线下的面积表示（ ）。",
+    "options": ["A. 功", "B. 内能变化", "C. 热量", "D. 焓变"],
+    "answer": "C",
+    "explanation": "可逆过程 δq = T ds，曲线与 s 轴围成的面积 ∫T ds 表示过程交换的热量。"
+  },
+  {
+    "id": 77,
+    "chapterId": "ch02",
+    "type": "choice",
+    "stem": "对于一个完成循环的热力系统，其内能的变化量（ ）。",
+    "options": ["A. 大于 0", "B. 小于 0", "C. 等于 0", "D. 无法确定"],
+    "answer": "C",
+    "explanation": "内能是状态参数，完成一个循环回到初态后 ΔU = 0。"
+  },
+  {
+    "id": 78,
+    "chapterId": "ch02",
+    "type": "choice",
+    "stem": "公式 [原图公式缺失] 的适用范围是____。",
+    "options": ["A. 理想气体、可逆过程", "B. 任意工质、可逆过程", "C. 理想气体、任意过程", "D. 任意工质、任意过程"],
+    "answer": "D",
+    "special": "missing_formula_q78",
+    "explanation": "【原卷缺失说明】原 PDF 文档中本题公式图片缺失。结合紧随其后的第 79 题（δq = du + p dv → B）和第 80 题（q = Δu + ∫p dv → B），传统热工题库中排在首位的一般为闭口系热力学第一定律普遍式 q = Δu + w（或 δq = du + δw），适用范围为 <strong>D. 任意工质、任意过程</strong>。请一并熟记全部四个常见公式的适用条件对照表：q=Δu+w → D；δq=du+pdv / δq=dh-vdp → B；δq=c<sub>v</sub>dT+δw → C；δq=c<sub>v</sub>dT+pdv → A。"
+  },
+  {
+    "id": 79,
+    "chapterId": "ch02",
+    "type": "choice",
+    "stem": "公式 δq = du + p dv 的适用范围是____。",
+    "options": ["A. 理想气体、可逆过程", "B. 任意工质、可逆过程", "C. 理想气体、任意过程", "D. 任意工质、任意过程"],
+    "answer": "B",
+    "explanation": "式中使用 du（对任意工质成立）和 δw = p dv（仅对可逆过程成立），故适用于任意工质、可逆过程。"
+  },
+  {
+    "id": 80,
+    "chapterId": "ch02",
+    "type": "choice",
+    "stem": "公式 q = Δu + ∫p dv 的适用范围是____。",
+    "options": ["A. 理想气体、可逆过程", "B. 任意工质、可逆过程", "C. 理想气体、任意过程", "D. 任意工质、任意过程"],
+    "answer": "B",
+    "explanation": "与第 79 题为同一方程的积分形式，Δu 适用于任意工质，w = ∫p dv 仅适用于可逆过程。"
+  },
+  {
+    "id": 81,
+    "chapterId": "ch02",
+    "type": "choice",
+    "stem": "热力学第一定律阐述了能量转换的____。",
+    "options": ["A. 方向", "B. 速度", "C. 限度", "D. 数量关系"],
+    "answer": "D",
+    "explanation": "第一定律揭示能量转换的数量守恒关系；第二定律揭示方向、条件和限度。"
+  },
+  {
+    "id": 82,
+    "chapterId": "ch02",
+    "type": "choice",
+    "stem": "热力学一般规定，系统从外界吸热为____，外界对系统做功为____。",
+    "options": ["A. 正/负", "B. 负/负", "C. 正/正", "D. 负/正"],
+    "answer": "A",
+    "explanation": "工程热力学惯例：吸热为正、放热为负；系统对外做功为正、外界对系统做功为负。"
+  },
+  {
+    "id": 83,
+    "chapterId": "ch02",
+    "type": "choice",
+    "stem": "在 p-V 图上，某比容（比体积）减小的理想气体可逆过程线下的面积表示该过程中系统所____。",
+    "options": ["A. 作的膨胀功的大小", "B. 消耗的外界功的大小", "C. 作的技术功的大小", "D. 消耗的热量"],
+    "answer": "B",
+    "explanation": "比容减小说明工质被压缩（dv < 0），曲线下面积表示压缩过程中系统消耗的外界功的大小。"
+  },
+  {
+    "id": 84,
+    "chapterId": "ch02",
+    "type": "term",
+    "stem": "膨胀功与技术功",
+    "answer": "<strong>含义：</strong><br>① <strong>膨胀功（体积功 w）</strong>：工质因容积变化克服外界阻力所做的功，可逆过程 δw = p dv。<br>② <strong>技术功（w<sub>t</sub>）</strong>：开口稳定流动系统中，工质膨胀功扣除进出口净推动功后可供工程直接利用的功（等于轴功与宏观动能、位能增量之和），可逆过程 δw<sub>t</sub> = -v dp。<br><strong>联系：</strong>两者相差进出口净推动功，即 w<sub>t</sub> = w - Δ(pv)（微分形式 δw<sub>t</sub> = δw - d(pv)）。",
+    "explanation": "在 p-v 图上，可逆膨胀功对应过程线与 v 轴所围面积，可逆技术功对应过程线与 p 轴所围面积。"
+  },
+  {
+    "id": 85,
+    "chapterId": "ch02",
+    "type": "term",
+    "stem": "热力学能与焓",
+    "answer": "<strong>含义：</strong><br>① <strong>热力学能（内能 U/u）</strong>：系统内部微观粒子热运动动能与分子间相互作用位能之和，是导出状态参数。<br>② <strong>焓（H/h）</strong>：定义为热力学能与压力、体积乘积之和，即 H = U + pV（h = u + pv），也是导出状态参数。<br><strong>联系：</strong>焓是流动工质特有的组合状态参数，在开口系统中代表工质随流动带入或带出控制体的内能与推动功之和；定容无功吸热等于 ΔU，定压无轴功稳流吸热等于 ΔH。",
+    "explanation": "注意：焓虽然在开口系分析中极具物理意义，但对于静止闭口系也同样是一个严格定义的状态参数。"
+  },
+  {
+    "id": 86,
+    "chapterId": "ch02",
+    "type": "short",
+    "stem": "热力学第一定律表达式及物理意义（闭口系统、稳定流动的开口系统）。",
+    "answer": "<strong>1. 闭口系统：</strong><br>表达式：<code>Q = ΔU + W</code>（比量形式 <code>q = Δu + w</code>；微元形式 <code>δq = du + δw</code>）。<br>物理意义：外界传给闭口系统的热量，一部分用于增加系统内部的热力学能，另一部分转化为系统对外界所做的膨胀功。<br><br><strong>2. 稳定流动的开口系统：</strong><br>表达式：<code>q = Δh + ½Δc<sup>2</sup> + gΔz + w<sub>s</sub></code>，记技术功 <code>w<sub>t</sub> = ½Δc<sup>2</sup> + gΔz + w<sub>s</sub></code>，则简写为 <code>q = Δh + w<sub>t</sub></code>（微元形式 <code>δq = dh + δw<sub>t</sub></code>）。<br>物理意义：单位质量工质流经稳定流动开口系统时从外界吸收的热量，一部分用于增加工质的焓，其余部分转化为系统对外输出的技术功（包括轴功、宏观动能增量与重力位能增量）。",
+    "explanation": "两个表达式都适用于任意工质、任意（对应闭口/稳流开口）过程。"
+  },
+  {
+    "id": 87,
+    "chapterId": "ch02",
+    "type": "short",
+    "stem": "p-V 图和 T-S 图表示功和热量。",
+    "special": "diagram_pv_ts",
+    "answer": "<strong>仅适用于可逆过程：</strong><br>1. <strong>p-v 图表示功</strong>：<br>① 过程曲线 1→2 与横轴（v 轴）之间所围的面积表示体积功 <code>w = ∫<sub>1</sub><sup>2</sup> p dv</code>：向右膨胀（v<sub>2</sub> > v<sub>1</sub>）面积为正，对外做膨胀功；向左压缩（v<sub>2</sub> < v<sub>1</sub>）面积为负，外界对系统做功。<br>② 过程曲线 1→2 与纵轴（p 轴）之间所围的面积表示技术功 <code>w<sub>t</sub> = -∫<sub>1</sub><sup>2</sup> v dp</code>：向下减压（p<sub>2</sub> < p<sub>1</sub>）对外做正技术功；向上升压消耗外界技术功。<br>③ 闭合循环曲线所围面积等于循环净功（顺时针正循环对外做正净功，逆时针逆循环消耗净功）。<br><br>2. <strong>T-s 图表示热量</strong>：<br>① 过程曲线 1→2 与横轴（s 轴）之间所围的面积表示交换的热量 <code>q = ∫<sub>1</sub><sup>2</sup> T ds</code>：向右熵增（s<sub>2</sub> > s<sub>1</sub>）表示吸热；向左熵减（s<sub>2</sub> < s<sub>1</sub>）表示放热。<br>② 闭合循环曲线所围面积等于循环净热量（由第一定律也等于循环净功）。",
+    "explanation": "作图与论述关键：务必强调“可逆过程”前提及曲线方向决定的正负号。"
+  },
+  {
+    "id": 88,
+    "chapterId": "ch02",
+    "type": "short",
+    "stem": "【热力学第一定律应用】某闭口系统经历一个循环后，系统向外界净放热为 50 kJ。请根据热力学第一定律说明：\n(1) 此循环的净传热量和净功量各为多少？\n(2) 外界对系统做的净功是多少？",
+    "answer": "<strong>解：</strong><br>(1) 按热力学符号规定，系统向外界放热取负值，故此循环的净传热量为：<br><code>Q<sub>net</sub> = -50 kJ</code><br>因为系统经历一个完整循环回到初始状态，状态参数热力学能的变化量 <code>ΔU = 0</code>。由闭口系统热力学第一定律 <code>Q<sub>net</sub> = ΔU + W<sub>net</sub></code> 得：<br><code>W<sub>net</sub> = Q<sub>net</sub> = -50 kJ</code><br>即循环净功量为 <code>-50 kJ</code>。<br><br>(2) 净功量 <code>W<sub>net</sub> = -50 kJ < 0</code> 表示系统消耗了外界功，即外界对系统做的净功为 <strong>50 kJ</strong>。",
+    "explanation": "此类基础计算题核心考察热力学符号惯例与循环 ΔU = 0 的应用。"
+  },
+  {
+    "id": 89,
+    "chapterId": "ch02",
+    "type": "short",
+    "stem": "某定量工质经历了 1-2-3-4-1 循环，试填充下表所缺的数据。",
+    "special": "table_q89",
+    "answer": "<strong>依据闭口系第一定律 <code>Q = ΔU + W</code> 及循环状态参数特性 <code>∑ΔU = 0</code> 逐行求解：</strong><br>• <strong>过程 1-2</strong>：<code>Q<sub>1-2</sub> = ΔU<sub>1-2</sub> + W<sub>1-2</sub> = 1390 + 0 = <strong>1390 kJ</strong></code><br>• <strong>过程 2-3</strong>：<code>ΔU<sub>2-3</sub> = Q<sub>2-3</sub> - W<sub>2-3</sub> = 0 - 395 = <strong>-395 kJ</strong></code><br>• <strong>过程 3-4</strong>：<code>Q<sub>3-4</sub> = ΔU<sub>3-4</sub> + W<sub>3-4</sub> = -1000 + 0 = <strong>-1000 kJ</strong></code><br>• <strong>过程 4-1</strong>：由循环一周 <code>ΔU<sub>1-2</sub> + ΔU<sub>2-3</sub> + ΔU<sub>3-4</sub> + ΔU<sub>4-1</sub> = 0</code>，得 <code>ΔU<sub>4-1</sub> = -(1390 - 395 - 1000) = <strong>+5 kJ</strong></code>；再由 <code>W<sub>4-1</sub> = Q<sub>4-1</sub> - ΔU<sub>4-1</sub> = 0 - 5 = <strong>-5 kJ</strong></code>。<br>• <strong>验算</strong>：<code>∑Q = 1390 + 0 - 1000 + 0 = +390 kJ</code>，<code>∑W = 0 + 395 + 0 - 5 = +390 kJ</code>，满足 <code>∑Q = ∑W</code>，完全闭合！",
+    "explanation": "可在下方交互表格中直接输入 5 个空格并点击校验！"
+  },
+  {
+    "id": 90,
+    "chapterId": "ch02",
+    "type": "short",
+    "stem": "试给出开口系统稳定流动能量方程的具体形式。体积功、流动功、技术功、内部功和轴功有何差别？有何联系？",
+    "answer": "<strong>1. 稳定流动能量方程：</strong><br>单位质量形式：<code>q = (h<sub>2</sub> - h<sub>1</sub>) + ½(c<sub>2</sub><sup>2</sup> - c<sub>1</sub><sup>2</sup>) + g(z<sub>2</sub> - z<sub>1</sub>) + w<sub>s</sub> = Δh + w<sub>t</sub></code><br>质量流量形式：<code>Φ = q<sub>m</sub>[Δh + ½Δc<sup>2</sup> + gΔz] + P<sub>s</sub></code><br><br><strong>2. 五种功的差别与联系：</strong><br>• <strong>体积功（膨胀功 w）</strong>：工质容积变化所做的功，可逆时 <code>w = ∫p dv</code>。<br>• <strong>流动功（推动功 pv）</strong>：工质进出开口系统界面传递的机械能，进出口净推动功为 <code>Δ(pv) = p<sub>2</sub>v<sub>2</sub> - p<sub>1</sub>v<sub>1</sub></code>。<br>• <strong>技术功（w<sub>t</sub>）</strong>：工质膨胀功扣除净推动功后可供技术利用的功，<code>w<sub>t</sub> = w - Δ(pv) = w<sub>s</sub> + ½Δc<sup>2</sup> + gΔz</code>，可逆时 <code>w<sub>t</sub> = -∫v dp</code>。<br>• <strong>轴功（w<sub>s</sub>）</strong>：通过机械主轴与外界直接交换的机械功，当宏观动能与位能变化可忽略时，<code>w<sub>s</sub> = w<sub>t</sub></code>。<br>• <strong>内部功（w<sub>i</sub>）</strong>：实际不可逆过程中，工质在机器内部实际转化给叶轮/活塞的轴功，它等于可逆技术功减去内部流动摩擦耗散功（扣除动能位能变化时，<code>w<sub>i</sub> = w<sub>t,实际</sub> - ½Δc<sup>2</sup> - gΔz</code>，且机械轴功再扣除轴承等外部机械摩擦损失得有效功）。<br><strong>核心联系式：</strong><code>w<sub>t</sub> = w - Δ(pv) = w<sub>s</sub> + ½Δc<sup>2</sup> + gΔz</code>；不可逆时实际体积功 <code>w = ∫p dv - w<sub>f</sub></code>（w<sub>f</sub> 为内部摩擦耗散功）。",
+    "explanation": "理清“体积功 - 净推动功 = 技术功 = 轴功 + 宏观动能增量 + 位能增量”这条主线即可一目了然。"
+  }
+]

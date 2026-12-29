@@ -1,0 +1,614 @@
+[
+  {
+    "id": 91,
+    "chapterId": "ch03",
+    "type": "fill",
+    "stem": "循环分类：____和逆向循环（制冷循环、热泵循环）。",
+    "blanks": ["正向循环（热机循环/动力循环）"],
+    "answer": "正向循环（热机循环/动力循环）",
+    "explanation": "按循环方向与目的分为正向循环（顺时针，将热能转为机械能）和逆向循环（逆时针，耗功将热量从低温泵向高温）。"
+  },
+  {
+    "id": 92,
+    "chapterId": "ch03",
+    "type": "fill",
+    "stem": "热力学第二定律的经典表述。____：不可能把热量从低温物体传到高温物体，而不产生其他变化。____：不可能从单一热源吸取热量使之完全变成有用的功，而不产生其他变化。",
+    "blanks": ["克劳修斯表述", "开尔文表述（开尔文-普朗克表述）"],
+    "answer": "克劳修斯表述；开尔文表述（开尔文-普朗克表述）",
+    "explanation": "克劳修斯表述针对传热方向性，开尔文表述针对热功转换不可逆性，二者在逻辑上完全等价。"
+  },
+  {
+    "id": 93,
+    "chapterId": "ch03",
+    "type": "fill",
+    "stem": "卡诺循环：____个____热源间的可逆循环，由____、____、____、____四个可逆过程组成。在 T-s 图上是个____形。",
+    "blanks": ["两", "恒温", "可逆等温吸热", "可逆绝热膨胀", "可逆等温放热", "可逆绝热压缩", "矩（长方）"],
+    "answer": "两；恒温；可逆等温吸热、可逆绝热膨胀、可逆等温放热、可逆绝热压缩；矩（长方）",
+    "explanation": "在 T-s 图上，等温线为水平线、可逆绝热（定熵）线为竖直线，因此卡诺循环呈现为规整的矩形。"
+  },
+  {
+    "id": 94,
+    "chapterId": "ch03",
+    "type": "fill",
+    "stem": "热效率的一般表达式为____，卡诺循环的热效率表达式为____，逆卡诺循环制冷系数表达式为____。",
+    "blanks": ["η<sub>t</sub> = w<sub>net</sub>/q<sub>1</sub> = 1 - q<sub>2</sub>/q<sub>1</sub>", "η<sub>c</sub> = 1 - T<sub>2</sub>/T<sub>1</sub>", "ε<sub>c</sub> = T<sub>2</sub> / (T<sub>1</sub> - T<sub>2</sub>)"],
+    "answer": "η<sub>t</sub> = w<sub>net</sub>/q<sub>1</sub> = 1 - q<sub>2</sub>/q<sub>1</sub>；η<sub>c</sub> = 1 - T<sub>2</sub>/T<sub>1</sub>；ε<sub>c</sub> = T<sub>2</sub> / (T<sub>1</sub> - T<sub>2</sub>)",
+    "explanation": "注意热效率一般式对任意正循环成立，而卡诺效率与逆卡诺制冷系数公式中的温度必须使用绝对温标 K。"
+  },
+  {
+    "id": 95,
+    "chapterId": "ch03",
+    "type": "fill",
+    "stem": "克劳修斯不等式为____，等号表示____，不等号表示____，q 取代数值，T 为____的温度。",
+    "blanks": ["∮(δq / T) ≤ 0", "可逆循环", "不可逆循环", "热源（边界传热处）"],
+    "answer": "∮(δq/T) ≤ 0；可逆循环；不可逆循环；热源（或边界传热处）",
+    "explanation": "克劳修斯积分中，吸热 δq > 0、放热 δq < 0，T 为系统与外界发生热量交换边界处（热源）的绝对温度。"
+  },
+  {
+    "id": 96,
+    "chapterId": "ch03",
+    "type": "fill",
+    "stem": "熵等于熵流和熵产之和，熵产总是大于或等于 0 的，不可能小于 0，其中等于 0 表示过程是____的。",
+    "blanks": ["可逆"],
+    "answer": "可逆",
+    "explanation": "严谨写作“熵变等于熵流和熵产之和”（ΔS = S<sub>f</sub> + S<sub>g</sub>）。熵产 S<sub>g</sub> 是不可逆程度的度量，S<sub>g</sub> = 0 表示可逆，S<sub>g</sub> > 0 表示不可逆。"
+  },
+  {
+    "id": 97,
+    "chapterId": "ch03",
+    "type": "fill",
+    "stem": "孤立系统熵增原理：____。",
+    "blanks": ["孤立系统的熵永不减少，即 ΔS<sub>iso</sub> ≥ 0（可逆过程取等号，不可逆过程取大于号）"],
+    "answer": "孤立系统的熵永不减少（ΔS<sub>iso</sub> ≥ 0），可逆过程熵不变，不可逆过程熵增大。",
+    "explanation": "孤立系统与外界无热量交换故熵流 S<sub>f</sub> = 0，因此 ΔS<sub>iso</sub> = S<sub>g</sub> ≥ 0。"
+  },
+  {
+    "id": 98,
+    "chapterId": "ch03",
+    "type": "choice",
+    "stem": "如循环的目的是向高温热源供热，则该循环是____。",
+    "options": ["A. 制冷循环", "B. 热机循环", "C. 正循环", "D. 热泵循环"],
+    "answer": "D",
+    "explanation": "同属逆循环，目的是从低温热源吸热称为制冷循环，目的是向高温热源供热称为热泵循环。"
+  },
+  {
+    "id": 99,
+    "chapterId": "ch03",
+    "type": "choice",
+    "stem": "热机的最理想循环是____。",
+    "options": ["A. 卡诺循环", "B. 逆卡诺循环", "C. 回热循环", "D. 奥托循环"],
+    "answer": "A",
+    "explanation": "由卡诺定理，在给定高、低温热源温限间，卡诺循环具有最高的热效率。"
+  },
+  {
+    "id": 100,
+    "chapterId": "ch03",
+    "type": "choice",
+    "stem": "工质经卡诺循环后又回到初始状态，其内能（热力学能）____。",
+    "options": ["A. 增加", "B. 减少", "C. 不变", "D. 增加或减少"],
+    "answer": "C",
+    "explanation": "内能是状态参数，经循环回到初态后不变。"
+  },
+  {
+    "id": 101,
+    "chapterId": "ch03",
+    "type": "choice",
+    "stem": "热效率的计算公式 η<sub>t</sub> = 1 - Q<sub>2</sub>/Q<sub>1</sub> 适用于____工质、____循环。",
+    "options": ["A. 理想气体 / 可逆", "B. 实际气体 / 可逆", "C. 任意气体 / 不可逆", "D. 任意气体 / 任意"],
+    "answer": "D",
+    "explanation": "该式直接由热力学第一定律 W<sub>net</sub> = Q<sub>1</sub> - Q<sub>2</sub> 推导而来，不涉及工质种类和过程可逆性，适用于任意工质、任意正循环。"
+  },
+  {
+    "id": 102,
+    "chapterId": "ch03",
+    "type": "choice",
+    "stem": "理想气体绝热过程中，工质的熵的变化量____。",
+    "options": ["A. 大于 0", "B. 小于 0", "C. 等于 0", "D. 大于等于 0"],
+    "answer": "D",
+    "explanation": "绝热过程熵流 S<sub>f</sub> = 0，故 ΔS = S<sub>g</sub> ≥ 0（可逆绝热等于 0，不可逆绝热大于 0）。"
+  },
+  {
+    "id": 103,
+    "chapterId": "ch03",
+    "type": "choice",
+    "stem": "理想气体可逆吸热过程中，下列____一定是增加的。",
+    "options": ["A. 内能（热力学能）", "B. 熵", "C. 压力", "D. 温度"],
+    "answer": "B",
+    "explanation": "可逆过程 ds = δq / T，吸热时 δq > 0、T > 0，故熵必然增加；吸热同时若剧烈膨胀降温，温度和内能反而可能减小。"
+  },
+  {
+    "id": 104,
+    "chapterId": "ch03",
+    "type": "choice",
+    "stem": "某闭口系统经历了一不可逆过程后，系统向外界放热 20 kJ，同时对外界作功为 10 kJ，则系统的熵的变化量为____。",
+    "options": ["A. 零", "B. 正", "C. 负", "D. 无法确定"],
+    "answer": "D",
+    "explanation": "系统熵变 ΔS = S<sub>f</sub> + S<sub>g</sub>。放热使熵流 S<sub>f</sub> < 0，不可逆使熵产 S<sub>g</sub> > 0，两者一负一正且未给出具体数值，故总熵变符号无法确定。"
+  },
+  {
+    "id": 105,
+    "chapterId": "ch03",
+    "type": "choice",
+    "stem": "在 p-V 图上的任意一个正循环，其压缩功____膨胀功。",
+    "options": ["A. 大于", "B. 等于", "C. 小于", "D. 无法确定"],
+    "answer": "C",
+    "explanation": "正循环对外净输出正功，即膨胀功大于所消耗的压缩功，故压缩功（绝对值）小于膨胀功。"
+  },
+  {
+    "id": 106,
+    "chapterId": "ch03",
+    "type": "choice",
+    "stem": "循环的目的是从低温热源吸热，则该循环是（ ）。",
+    "options": ["A. 热机循环", "B. 制冷循环", "C. 正循环", "D. 热泵循环"],
+    "answer": "B",
+    "explanation": "从低温被冷却物体持续吸热维持低温的逆向循环为制冷循环。"
+  },
+  {
+    "id": 107,
+    "chapterId": "ch03",
+    "type": "choice",
+    "stem": "热力学第二定律的开尔文表述指出（ ）。",
+    "options": ["A. 热量不能从低温物体传向高温物体", "B. 不可能从单一热源吸热使之完全变为有用功而不产生其他变化", "C. 第二类永动机是不可能制成的", "D. 以上都是"],
+    "answer": "B",
+    "explanation": "B 是开尔文表述的标准原文；A 缺少“不产生其他变化”且属克劳修斯表述，故 D 错误；C 是开尔文表述的直接推论，标准表述选 B。"
+  },
+  {
+    "id": 108,
+    "chapterId": "ch03",
+    "type": "choice",
+    "stem": "工质完成一个卡诺循环后，其熵的变化量（ ）。",
+    "options": ["A. 增加", "B. 减少", "C. 不变", "D. 无法确定"],
+    "answer": "C",
+    "explanation": "熵是状态参数，完成任意循环回到初态后 Δs = 0，保持不变。"
+  },
+  {
+    "id": 109,
+    "chapterId": "ch03",
+    "type": "choice",
+    "stem": "卡诺循环的热效率取决于（ ）。",
+    "options": ["A. 工质性质", "B. 循环的吸热量", "C. 高、低温热源的温度", "D. 循环的放热量"],
+    "answer": "C",
+    "explanation": "由 η<sub>c</sub> = 1 - T<sub>2</sub>/T<sub>1</sub> 可知，仅取决于高温与低温热源的绝对温度。"
+  },
+  {
+    "id": 110,
+    "chapterId": "ch03",
+    "type": "choice",
+    "stem": "理想气体经过一个不可逆绝热过程后，其熵（ ）。",
+    "options": ["A. 增加", "B. 减少", "C. 不变", "D. 可能增加也可能减少"],
+    "answer": "A",
+    "explanation": "绝热 S<sub>f</sub> = 0，不可逆 S<sub>g</sub> > 0，故 ΔS = S<sub>g</sub> > 0，熵必然增加。"
+  },
+  {
+    "id": 111,
+    "chapterId": "ch03",
+    "type": "choice",
+    "stem": "在 T-s 图上，一个熵增加的可逆过程线下的面积表示该过程中系统（ ）。",
+    "options": ["A. 吸收的热量", "B. 对外作的功", "C. 内能的变化", "D. 焓的变化"],
+    "answer": "A",
+    "explanation": "可逆过程 q = ∫T ds > 0，表示吸收的热量。"
+  },
+  {
+    "id": 112,
+    "chapterId": "ch03",
+    "type": "choice",
+    "stem": "孤立系统内发生不可逆过程时，系统的熵（ ）。",
+    "options": ["A. 不变", "B. 减小", "C. 增大", "D. 不确定"],
+    "answer": "C",
+    "explanation": "由孤立系统熵增原理，不可逆过程 ΔS<sub>iso</sub> = S<sub>g</sub> > 0，熵增大。"
+  },
+  {
+    "id": 113,
+    "chapterId": "ch03",
+    "type": "choice",
+    "stem": "热力学第二定律阐明了能量传递和转换过程中的方向、条件和____。",
+    "options": ["A. 速度", "B. 限度", "C. 速率", "D. 数量"],
+    "answer": "B",
+    "explanation": "第一定律解决“数量”守恒；第二定律阐明热力过程的“方向、条件和限度”（如卡诺效率上限）。"
+  },
+  {
+    "id": 114,
+    "chapterId": "ch03",
+    "type": "choice",
+    "stem": "卡诺循环是由____组成的。",
+    "options": ["A. 等温过程和定压过程", "B. 等温过程和定容过程", "C. 等温过程和绝热过程", "D. 绝热过程和定容过程"],
+    "answer": "C",
+    "explanation": "卡诺循环由两个可逆等温过程和两个可逆绝热（定熵）过程组成。"
+  },
+  {
+    "id": 115,
+    "chapterId": "ch03",
+    "type": "term",
+    "stem": "正循环（热机循环） 与 逆循环（制冷/热泵循环）",
+    "answer": "<strong>含义：</strong><br>① <strong>正循环（热机循环/动力循环）</strong>：在 p-v 图和 T-s 图上呈顺时针方向进行，从高温热源吸热 Q<sub>1</sub>、向低温热源放热 Q<sub>2</sub>，对外输出净功 W<sub>net</sub> = Q<sub>1</sub> - Q<sub>2</sub> > 0，以热效率 η<sub>t</sub> = W<sub>net</sub>/Q<sub>1</sub> 评价经济性。<br>② <strong>逆循环（制冷/热泵循环）</strong>：在 p-v 图和 T-s 图上呈逆时针方向进行，消耗外界净功 W<sub>0</sub>，从低温热源吸热 Q<sub>2</sub> 并向高温热源放热 Q<sub>1</sub> = Q<sub>2</sub> + W<sub>0</sub>；以制冷为目的用制冷系数 ε = Q<sub>2</sub>/W<sub>0</sub> 评价，以供热为目的用供热系数 ε' = Q<sub>1</sub>/W<sub>0</sub> = ε + 1 评价。<br><strong>联系：</strong>二者热力过程方向相反、能量转换目的相反，均须遵循热力学第一、第二定律（必须有两个以上不同温度热源）。",
+    "explanation": "注意制冷与热泵同属逆循环，仅利用端不同（低温吸热 vs 高温放热）。"
+  },
+  {
+    "id": 116,
+    "chapterId": "ch03",
+    "type": "term",
+    "stem": "卡诺循环 与 逆卡诺循环",
+    "answer": "<strong>含义：</strong><br>① <strong>卡诺循环</strong>：工作在恒温高温热源 T<sub>1</sub> 与恒温低温热源 T<sub>2</sub> 之间的可逆正循环（两个可逆等温 + 两个可逆绝热），热效率 η<sub>c</sub> = 1 - T<sub>2</sub>/T<sub>1</sub>。<br>② <strong>逆卡诺循环</strong>：将卡诺循环逆向进行的可逆逆循环，其制冷系数 ε<sub>c</sub> = T<sub>2</sub>/(T<sub>1</sub> - T<sub>2</sub>)，供热系数 ε'<sub>c</sub> = T<sub>1</sub>/(T<sub>1</sub> - T<sub>2</sub>)。<br><strong>联系：</strong>二者均为理想极限循环，分别代表给定两恒温热源间一切实际热机热效率的最高上限与一切实际制冷机/热泵性能系数的最高上限。",
+    "explanation": "在 T-s 图上均为矩形，仅循环箭头方向相反（顺时针 vs 逆时针）。"
+  },
+  {
+    "id": 117,
+    "chapterId": "ch03",
+    "type": "term",
+    "stem": "熵流 与 熵产",
+    "answer": "<strong>含义：</strong><br>① <strong>熵流（S<sub>f</sub>）</strong>：系统与外界发生热量交换时随热量传入或传出边界的熵，<code>S<sub>f</sub> = ∫(δQ/T)</code>；吸热为正、放热为负、绝热为零。<br>② <strong>熵产（S<sub>g</sub>）</strong>：由于系统内部各种不可逆耗散因素（摩擦、有限温差传热、节流、混合等）在系统内部新产生的熵，恒满足 <code>S<sub>g</sub> ≥ 0</code>（可逆 = 0，不可逆 > 0）。<br><strong>联系：</strong>系统的总熵变等于熵流与熵产之和，即熵方程 <code>ΔS = S<sub>f</sub> + S<sub>g</sub></code>；熵流可正可负可零，熵产永不为负。",
+    "explanation": "牢记：熵变 ΔS 是状态参数变化，熵流 S<sub>f</sub> 和熵产 S<sub>g</sub> 都是过程量。"
+  },
+  {
+    "id": 118,
+    "chapterId": "ch03",
+    "type": "short",
+    "stem": "简述热力学第二定律的实质。为什么第二类永动机不可能实现？",
+    "answer": "<strong>1. 热力学第二定律的实质：</strong><br>自然界中一切与热现象有关的宏观实际过程都是具有方向性的不可逆过程。能量不仅有“量”的守恒，还有“质”（品位）的差异——机械能可以 100% 无条件转化为热能，而热能无法无条件完全转化为机械能；自发过程总是朝着孤立系统熵增大的方向进行。<br><br><strong>2. 第二类永动机不可能实现的原因：</strong><br>第二类永动机企图只从单一热源（如海洋、大气）吸取热量并使之连续不断地完全转化为有用功，而不引起任何其他变化（即不向低温热源放热）。这种设想虽然不违背能量守恒（热力学第一定律），但直接违背了热力学第二定律的开尔文表述（也等价于孤立系统熵减 ΔS<sub>iso</sub> = -Q/T < 0），因此不可能实现。",
+    "explanation": "区分第一类永动机（违背能量守恒/第一定律）与第二类永动机（违背方向性/第二定律）。"
+  },
+  {
+    "id": 119,
+    "chapterId": "ch03",
+    "type": "short",
+    "stem": "什么是卡诺定理？它对提高热机热效率的指导意义是什么？",
+    "answer": "<strong>1. 卡诺定理内容：</strong><br>① 在相同的高温热源 T<sub>1</sub> 和低温热源 T<sub>2</sub> 之间工作的一切可逆热机，其热效率都相等且等于卡诺效率 <code>η<sub>c</sub> = 1 - T<sub>2</sub>/T<sub>1</sub></code>，与工质性质无关。<br>② 在相同两热源间工作的一切不可逆热机，其热效率必然小于可逆热机的热效率。<br><br><strong>2. 对提高实际热机热效率的指导意义：</strong><br>① <strong>提高平均吸热温度 T<sub>1m</sub></strong>：例如提高锅炉新汽初温与初压、提高内燃机压缩比、采用给水回热等。<br>② <strong>降低平均放热温度 T<sub>2m</sub></strong>：例如降低汽轮机凝汽器背压（提高真空度），使其尽量接近环境冷却水温。<br>③ <strong>尽量减少循环内部与外部的不可逆损失</strong>：如减小传热温差、减少流动摩擦、节流损失和散热损失，使实际循环尽量逼近可逆循环。",
+    "explanation": "三大工程方向可浓缩为：提 T<sub>1</sub>、降 T<sub>2</sub>、减不可逆损失。"
+  },
+  {
+    "id": 120,
+    "chapterId": "ch03",
+    "type": "short",
+    "stem": "试用孤立系统熵增原理证明：有限温差下的热量传递是一典型的不可逆过程；而等温传热为一可逆过程。",
+    "answer": "<strong>证明：</strong><br>设高温恒温热源温度为 T<sub>1</sub>，低温恒温热源温度为 T<sub>2</sub>（T<sub>1</sub> ≥ T<sub>2</sub>），高温热源向低温热源传递热量 Q（Q > 0）。将两热源共同取为一个孤立系统。<br>1. 高温热源放热 Q，其熵变为：<code>ΔS<sub>1</sub> = -Q / T<sub>1</sub></code><br>2. 低温热源吸热 Q，其熵变为：<code>ΔS<sub>2</sub> = +Q / T<sub>2</sub></code><br>3. 孤立系统总熵变为：<br><code>ΔS<sub>iso</sub> = ΔS<sub>1</sub> + ΔS<sub>2</sub> = Q (1/T<sub>2</sub> - 1/T<sub>1</sub>) = Q (T<sub>1</sub> - T<sub>2</sub>) / (T<sub>1</sub> T<sub>2</sub>)</code><br><br><strong>结论：</strong><br>• 当存在有限温差 <code>T<sub>1</sub> > T<sub>2</sub></code> 时，<code>ΔS<sub>iso</sub> > 0</code>，由孤立系统熵增原理可知，该传热过程必然是<strong>不可逆过程</strong>，且温差越大，熵产越大、不可逆损失越严重。<br>• 当极限趋近等温传热 <code>T<sub>1</sub> → T<sub>2</sub></code>（无限小温差传热）时，<code>ΔS<sub>iso</sub> = 0</code>，此时熵产为零，过程为<strong>可逆过程</strong>。证毕。",
+    "explanation": "书写证明时需明确选取“两热源组成孤立系统”，并分别写出放热与吸热热源的熵变表达式。"
+  },
+  {
+    "id": 121,
+    "chapterId": "ch03",
+    "type": "short",
+    "stem": "如果让热机工作在 600 K 和 300 K 的高低温之间，那么每抽取 240 kJ 热量，能否获得 130 kJ 的功？为什么？",
+    "answer": "<strong>答：不能。</strong><br><strong>计算与理由：</strong><br>1. 已知高温热源 <code>T<sub>1</sub> = 600 K</code>，低温热源 <code>T<sub>2</sub> = 300 K</code>。<br>2. 根据卡诺定理，在这两热源间工作的一切热机，其最高理论热效率为卡诺效率：<br><code>η<sub>c</sub> = 1 - T<sub>2</sub> / T<sub>1</sub> = 1 - 300 / 600 = 50%</code><br>3. 每吸收 <code>Q<sub>1</sub> = 240 kJ</code> 热量，理论上最多只能获得的功为：<br><code>W<sub>max</sub> = Q<sub>1</sub> · η<sub>c</sub> = 240 × 50% = 120 kJ</code><br>4. 若想获得 130 kJ 的功，其热效率将达 <code>η = 130 / 240 = 54.17% > η<sub>c</sub> (50%)</code>，违背卡诺定理与热力学第二定律，因此<strong>不可能实现</strong>。",
+    "explanation": "也可用克劳修斯不等式验算：放热 Q<sub>2</sub> = 240 - 130 = 110 kJ，∮δQ/T = 240/600 - 110/300 = 0.4 - 0.367 = +0.033 > 0，违反克劳修斯不等式。"
+  },
+  {
+    "id": 122,
+    "chapterId": "ch03",
+    "type": "short",
+    "stem": "某热机中工质先从 T<sub>1</sub>'=1000 K 的热源吸热 150 kJ/kg，再从 T<sub>1</sub>''=1500 K 的热源吸热 450 kJ/kg，向 T<sub>2</sub>=500 K 的热源放热 360 kJ/kg，试判断该循环能否实现？是否为可逆循环？若令该热机做逆循环，能否实现？（尝试分别用克劳修斯不等式和孤立系统熵增原理两种判据求解）",
+    "answer": "<strong>一、判断正循环：</strong><br>对工质取吸热为正、放热为负：<code>q<sub>1</sub>' = +150 kJ/kg</code>（1000 K），<code>q<sub>1</sub>'' = +450 kJ/kg</code>（1500 K），<code>q<sub>2</sub> = -360 kJ/kg</code>（500 K）。<br><br><strong>方法 1（克劳修斯不等式）：</strong><br><code>∮(δq / T) = 150/1000 + 450/1500 + (-360)/500 = 0.15 + 0.30 - 0.72 = -0.27 kJ/(kg·K) < 0</code><br>满足 <code>∮(δq/T) < 0</code>，故<strong>该正循环能够实现，且为不可逆循环</strong>。<br><br><strong>方法 2（孤立系统熵增原理）：</strong><br>将热机与三个热源组成孤立系统。工质经一循环 <code>Δs<sub>工质</sub> = 0</code>；三个热源的熵变分别为：<br><code>Δs<sub>1</sub>' = -150/1000 = -0.15</code>，<code>Δs<sub>1</sub>'' = -450/1500 = -0.30</code>，<code>Δs<sub>2</sub> = +360/500 = +0.72</code>（单位 kJ/(kg·K)）。<br>孤立系统总熵变：<code>Δs<sub>iso</sub> = 0 - 0.15 - 0.30 + 0.72 = +0.27 kJ/(kg·K) > 0</code><br>满足 <code>Δs<sub>iso</sub> > 0</code>，同样得出：<strong>该正循环能够实现，为不可逆循环</strong>。<br><br><strong>二、若令该热机做逆循环：</strong><br>所有热交换方向反向（向 1000 K、1500 K 放热，从 500 K 吸热）：<br>• 克劳修斯积分：<code>∮(δq/T) = -0.15 - 0.30 + 0.72 = +0.27 kJ/(kg·K) > 0</code>（违背克劳修斯不等式）；<br>• 孤立系统熵变：<code>Δs<sub>iso</sub> = +0.15 + 0.30 - 0.72 = -0.27 kJ/(kg·K) < 0</code>（违背熵增原理）。<br>结论：<strong>逆循环不能实现！</strong>",
+    "explanation": "注意两种方法中热源熵变符号恰好与工质吸放热符号相反，数值互为相反数（-0.27 与 +0.27）。"
+  },
+  {
+    "id": 123,
+    "chapterId": "ch04",
+    "type": "fill",
+    "stem": "理想气体：假想气体，其分子是些____的，____体积，分子间____作用力。其内能是____的单值函数。",
+    "blanks": ["有质量（弹性刚球）", "不占（无）", "无相互", "温度"],
+    "answer": "有质量（弹性刚球）；不占（无）；无相互；温度",
+    "explanation": "因为理想气体分子间无相互作用力，内位能为零，故内能仅包含分子热运动动能，只是温度的单值函数。"
+  },
+  {
+    "id": 124,
+    "chapterId": "ch04",
+    "type": "fill",
+    "stem": "理想气体的热力学能、焓、熵的表达式：____。",
+    "blanks": ["du = c<sub>v</sub> dT；dh = c<sub>p</sub> dT；ds = c<sub>v</sub> dT/T + R<sub>g</sub> dv/v = c<sub>p</sub> dT/T - R<sub>g</sub> dp/p"],
+    "answer": "du = c<sub>v</sub> dT（Δu = c<sub>v</sub>ΔT）；dh = c<sub>p</sub> dT（Δh = c<sub>p</sub>ΔT）；Δs = c<sub>v</sub> ln(T<sub>2</sub>/T<sub>1</sub>) + R<sub>g</sub> ln(v<sub>2</sub>/v<sub>1</sub>) = c<sub>p</sub> ln(T<sub>2</sub>/T<sub>1</sub>) - R<sub>g</sub> ln(p<sub>2</sub>/p<sub>1</sub>)",
+    "explanation": "这三组表达式在理想气体任意过程（不论可逆与否）中都成立，因为 u、h、s 都是状态参数。"
+  },
+  {
+    "id": 125,
+    "chapterId": "ch04",
+    "type": "fill",
+    "stem": "1 kg 理想气体的状态方程为____，其中理想气体的气体常数 R<sub>g</sub> 与气体的状态____，与气体的种类____。",
+    "blanks": ["pv = R<sub>g</sub>T", "无关", "有关"],
+    "answer": "pv = R<sub>g</sub>T；无关；有关",
+    "explanation": "R<sub>g</sub> = R / M（通用气体常数 8.3145 kJ/(kmol·K) 除以摩尔质量 M），仅取决于气体种类，与 p、v、T 状态无关。"
+  },
+  {
+    "id": 126,
+    "chapterId": "ch04",
+    "type": "choice",
+    "stem": "理想气体的内能是____的函数。",
+    "options": ["A. 压力和温度", "B. 温度和比容", "C. 只有温度", "D. 只有压力"],
+    "answer": "C",
+    "explanation": "焦耳定律表明理想气体的内能仅是温度的单值函数。"
+  },
+  {
+    "id": 127,
+    "chapterId": "ch04",
+    "type": "choice",
+    "stem": "满足 q=w 关系的热力过程是____。",
+    "options": ["A. 任意气体定温过程", "B. 任意气体定容过程", "C. 理想气体定温过程", "D. 理想气体可逆过程"],
+    "answer": "C",
+    "explanation": "由 q = Δu + w 可知 q = w 等价于 Δu = 0。只有理想气体的定温过程能保证 ΔT = 0 ⇒ Δu = 0（实际气体定温时比容变化仍会引起内位能变化）。"
+  },
+  {
+    "id": 128,
+    "chapterId": "ch04",
+    "type": "choice",
+    "stem": "理想气体过程方程为 pv<sup>n</sup> = 常数，当 n = 0 时，其热力过程是____。",
+    "options": ["A. 等容过程", "B. 等压过程", "C. 等温过程", "D. 绝热过程"],
+    "answer": "B",
+    "explanation": "n = 0 时 p·v<sup>0</sup> = p = 常数，即等压过程。"
+  },
+  {
+    "id": 129,
+    "chapterId": "ch04",
+    "type": "choice",
+    "stem": "理想气体过程方程为 pv<sup>n</sup> = 常数，当 n = 1 时，其热力过程是____。",
+    "options": ["A. 等容过程", "B. 等压过程", "C. 等温过程", "D. 绝热过程"],
+    "answer": "C",
+    "explanation": "n = 1 时 pv = 常数，由 pv = R<sub>g</sub>T 得 T = 常数，即等温过程。"
+  },
+  {
+    "id": 130,
+    "chapterId": "ch04",
+    "type": "choice",
+    "stem": "理想气体过程方程为 pv<sup>n</sup> = 常数，当 n = ±∞ 时，其热力过程是____。",
+    "options": ["A. 等容过程", "B. 等压过程", "C. 等温过程", "D. 绝热过程"],
+    "answer": "A",
+    "explanation": "将 pv<sup>n</sup> = C 两边开 n 次方得 p<sup>1/n</sup> v = C'，当 n → ±∞ 时 v = 常数，即等容过程。"
+  },
+  {
+    "id": 131,
+    "chapterId": "ch04",
+    "type": "choice",
+    "stem": "在 T-S 图上，一个温度升高的理想气体可逆过程线表示该过程是一个____过程。",
+    "options": ["A. 吸热", "B. 放热", "C. 内能（热力学能）增加", "D. 内能减少"],
+    "answer": "C",
+    "explanation": "对理想气体，温度升高必然意味着热力学能增加（Δu = c<sub>v</sub>ΔT > 0）；但升温过程可以是绝热压缩或放热压缩，不一定吸热。"
+  },
+  {
+    "id": 132,
+    "chapterId": "ch04",
+    "type": "choice",
+    "stem": "在理想气体的定温过程中，技术功是膨胀功的____倍。",
+    "options": ["A. 0", "B. 1", "C. κ", "D. 2"],
+    "answer": "B",
+    "explanation": "理想气体多变过程中 w<sub>t</sub> = n w，定温过程 n = 1（且 Δ(pv) = R<sub>g</sub>ΔT = 0），故 w<sub>t</sub> = w，为 1 倍。"
+  },
+  {
+    "id": 133,
+    "chapterId": "ch04",
+    "type": "choice",
+    "stem": "δq = c<sub>v</sub> dT + p dv 适用于____工质，____过程。",
+    "options": ["A. 任意/任意", "B. 任意/可逆", "C. 理想/任意", "D. 理想/可逆"],
+    "answer": "D",
+    "explanation": "du = c<sub>v</sub> dT 仅适用于理想气体，δw = p dv 仅适用于可逆过程，故合并适用于理想气体、可逆过程。"
+  },
+  {
+    "id": 134,
+    "chapterId": "ch04",
+    "type": "choice",
+    "stem": "当空气被视为理想气体时，其内能（热力学能）由____决定。",
+    "options": ["A. 熵", "B. 比容（比体积）", "C. 压力", "D. 温度"],
+    "answer": "D",
+    "explanation": "理想气体内能仅由温度唯一决定。"
+  },
+  {
+    "id": 135,
+    "chapterId": "ch04",
+    "type": "choice",
+    "stem": "可逆的绝热过程是一个____。",
+    "options": ["A. 定压过程", "B. 定温过程", "C. 定熵过程", "D. 定焓过程"],
+    "answer": "C",
+    "explanation": "可逆绝热过程 S<sub>f</sub> = 0 且 S<sub>g</sub> = 0，故 ΔS = 0，即定熵过程。"
+  },
+  {
+    "id": 136,
+    "chapterId": "ch04",
+    "type": "choice",
+    "stem": "理想气体对外作功过程，当温度升高时，该过程是____。",
+    "options": ["A. 吸热过程", "B. 放热过程", "C. 绝热过程", "D. 不一定"],
+    "answer": "A",
+    "explanation": "对外做功 w > 0，温度升高 Δu > 0，由 q = Δu + w > 0 可知必然是吸热过程。"
+  },
+  {
+    "id": 137,
+    "chapterId": "ch04",
+    "type": "choice",
+    "stem": "理想气体的内能是（ ）的单值函数。",
+    "options": ["A. 压力", "B. 比容", "C. 温度", "D. 熵"],
+    "answer": "C",
+    "explanation": "理想气体内能是温度的单值函数。"
+  },
+  {
+    "id": 138,
+    "chapterId": "ch04",
+    "type": "choice",
+    "stem": "理想气体过程方程 pv<sup>n</sup> = 常数，当 n = κ（绝热指数）时，该过程是（ ）。",
+    "options": ["A. 等压过程", "B. 等温过程", "C. 可逆绝热过程", "D. 等容过程"],
+    "answer": "C",
+    "explanation": "pv<sup>κ</sup> = 常数是理想气体可逆绝热（定熵）过程的过程方程。"
+  },
+  {
+    "id": 139,
+    "chapterId": "ch04",
+    "type": "choice",
+    "stem": "在 p-V 图上，一个理想气体的定温过程线是（ ）。",
+    "options": ["A. 一条竖直线", "B. 一条水平线", "C. 一条等边双曲线", "D. 一条斜直线"],
+    "answer": "C",
+    "explanation": "定温过程 pV = 常数，在 p-V 坐标系中是一条等边双曲线。"
+  },
+  {
+    "id": 140,
+    "chapterId": "ch04",
+    "type": "choice",
+    "stem": "一定质量的理想气体在定容条件下，温度从 27 °C 上升到 127 °C，其压力等于原来的____。",
+    "options": ["A. 4/3", "B. 3/4", "C. 127/27", "D. 2"],
+    "answer": "A",
+    "explanation": "先换算绝对温度：T<sub>1</sub> = 27 + 273 = 300 K，T<sub>2</sub> = 127 + 273 = 400 K。定容时 p<sub>2</sub>/p<sub>1</sub> = T<sub>2</sub>/T<sub>1</sub> = 400/300 = 4/3。"
+  },
+  {
+    "id": 141,
+    "chapterId": "ch04",
+    "type": "choice",
+    "stem": "一定质量的理想气体在等压作用下，温度从 127 °C 上升到 227 °C，其比容（比体积）等于原来的____。",
+    "options": ["A. 4/5", "B. 5/4", "C. 127/227", "D. 227/127"],
+    "answer": "B",
+    "explanation": "T<sub>1</sub> = 127 + 273 = 400 K，T<sub>2</sub> = 227 + 273 = 500 K。等压时 v<sub>2</sub>/v<sub>1</sub> = T<sub>2</sub>/T<sub>1</sub> = 500/400 = 5/4。"
+  },
+  {
+    "id": 142,
+    "chapterId": "ch04",
+    "type": "choice",
+    "stem": "理想气体放热过程中，若工质温度上升，则其膨胀功一定____。",
+    "options": ["A. 小于零", "B. 大于零", "C. 等于零", "D. 不一定"],
+    "answer": "A",
+    "explanation": "放热 q < 0，温度上升 Δu > 0，故 w = q - Δu < 0（外界对其做压缩功）。"
+  },
+  {
+    "id": 143,
+    "chapterId": "ch04",
+    "type": "choice",
+    "stem": "理想气体等温过程中吸入的热量____对外做的功量。",
+    "options": ["A. 大于", "B. 等于", "C. 小于", "D. 无法确定"],
+    "answer": "B",
+    "explanation": "理想气体等温过程 Δu = 0，由 q = Δu + w 得 q = w。"
+  },
+  {
+    "id": 144,
+    "chapterId": "ch04",
+    "type": "choice",
+    "stem": "对于一定质量的理想气体，不可能发生的过程是____。",
+    "options": ["A. 气体绝热压缩，温度降低", "B. 气体放热，温度升高", "C. 气体绝热膨胀，温度降低", "D. 气体吸热，温度升高"],
+    "answer": "A",
+    "explanation": "绝热压缩时 q = 0、w < 0，由 Δu = q - w = -w > 0 可知温度必定升高，绝不可能降低。"
+  },
+  {
+    "id": 145,
+    "chapterId": "ch04",
+    "type": "choice",
+    "stem": "对于一定质量的理想气体，可能发生的过程是____。",
+    "options": ["A. 定温放热，压强增大", "B. 定容吸热，温度不变", "C. 绝热膨胀，温度升高", "D. 定温压缩，气体吸热"],
+    "answer": "A",
+    "explanation": "A：定温放热 q = w < 0，体积减小，由 pv = R<sub>g</sub>T 知压强增大（可能）；B 定容吸热必升温；C 绝热膨胀必降温；D 定温压缩必放热。"
+  },
+  {
+    "id": 146,
+    "chapterId": "ch04",
+    "type": "choice",
+    "stem": "下列____过程中，理想气体的内能（热力学能）是增加的。",
+    "options": ["A. 定温加热", "B. 绝热膨胀", "C. 定压放热", "D. 定容加热"],
+    "answer": "D",
+    "explanation": "理想气体内能增加即温度升高：定容加热 w = 0、q > 0 ⇒ Δu = q > 0。"
+  },
+  {
+    "id": 147,
+    "chapterId": "ch04",
+    "type": "choice",
+    "stem": "下列____过程中，理想气体的内能（热力学能）是减少的。",
+    "options": ["A. 绝热压缩", "B. 绝热膨胀", "C. 定温加热", "D. 定温放热"],
+    "answer": "B",
+    "explanation": "绝热膨胀 q = 0、w > 0 ⇒ Δu = -w < 0，内能减少、温度降低。"
+  },
+  {
+    "id": 148,
+    "chapterId": "ch04",
+    "type": "choice",
+    "stem": "对理想气体，下列____过程的比容（比体积）是减少的。",
+    "options": ["A. 绝热压缩", "B. 绝热膨胀", "C. 定压加热", "D. 定温加热"],
+    "answer": "A",
+    "explanation": "压缩即比体积减小；其余三项（绝热膨胀、定压加热、定温吸热膨胀）比容均增加。"
+  },
+  {
+    "id": 149,
+    "chapterId": "ch04",
+    "type": "choice",
+    "stem": "对理想气体，下列____过程的比容（比体积）是增加的。",
+    "options": ["A. 绝热压缩", "B. 绝热膨胀", "C. 定温放热", "D. 定压放热"],
+    "answer": "B",
+    "explanation": "膨胀即比体积增大；绝热压缩、定温放热（被压缩）、定压放热（降温收缩）比容均减小。"
+  },
+  {
+    "id": 150,
+    "chapterId": "ch04",
+    "type": "choice",
+    "stem": "对理想气体，下列____过程的温度是降低的。",
+    "options": ["A. 绝热压缩", "B. 定容加热", "C. 定压加热", "D. 定压放热"],
+    "answer": "D",
+    "explanation": "定压放热 q = c<sub>p</sub>ΔT < 0 ⇒ 温度降低；前三项温度均升高。"
+  },
+  {
+    "id": 151,
+    "chapterId": "ch04",
+    "type": "choice",
+    "stem": "对理想气体，下列____过程的温度是增加的。",
+    "options": ["A. 绝热压缩", "B. 绝热膨胀", "C. 定容放热", "D. 定压放热"],
+    "answer": "A",
+    "explanation": "绝热压缩外界做功全部转化为内能增量，温度升高；其余三项温度均降低。"
+  },
+  {
+    "id": 152,
+    "chapterId": "ch04",
+    "type": "choice",
+    "stem": "在理想气体的绝热过程中，技术功是膨胀功的____倍。",
+    "options": ["A. 0", "B. 1", "C. κ", "D. 2"],
+    "answer": "C",
+    "explanation": "理想气体绝热过程多变指数 n = κ，由 w<sub>t</sub> = n w 可得 w<sub>t</sub> = κw。"
+  },
+  {
+    "id": 153,
+    "chapterId": "ch04",
+    "type": "choice",
+    "stem": "在定容过程中，空气（为理想气体，下同）吸收的热量有____转化为内能（热力学能）增加量。",
+    "options": ["A. 50%", "B. 71.4%", "C. 86.3%", "D. 100%"],
+    "answer": "D",
+    "explanation": "定容过程 w = 0，故 q = Δu，吸收的热量 100% 转化为内能增加量。（注：71.4% 是定压过程的 Δu/q 比例）。"
+  },
+  {
+    "id": 154,
+    "chapterId": "ch04",
+    "type": "choice",
+    "stem": "在定容过程中，空气吸收的热量有____转化为对外作功量。",
+    "options": ["A. 0%", "B. 50%", "C. 71.4%", "D. 100%"],
+    "answer": "A",
+    "explanation": "定容过程容积不变，膨胀功 w = 0，转化为对外作功的比例为 0%。"
+  },
+  {
+    "id": 155,
+    "chapterId": "ch04",
+    "type": "choice",
+    "stem": "在定温过程中，空气吸收的热量有____转化为内能（热力学能）增加量。",
+    "options": ["A. 0%", "B. 50%", "C. 86.3%", "D. 100%"],
+    "answer": "A",
+    "explanation": "理想气体定温过程 ΔT = 0 ⇒ Δu = 0，转化为内能增量的比例为 0%。"
+  },
+  {
+    "id": 156,
+    "chapterId": "ch04",
+    "type": "choice",
+    "stem": "在定温过程中，空气吸收的热量有____转化为对外作功量。",
+    "options": ["A. 28.6%", "B. 50%", "C. 71.4%", "D. 100%"],
+    "answer": "D",
+    "explanation": "理想气体定温过程 Δu = 0 ⇒ q = w，吸热 100% 转化为对外作功量。"
+  },
+  {
+    "id": 157,
+    "chapterId": "ch04",
+    "type": "choice",
+    "stem": "理想气体吸热过程，当温度下降时，其膨胀功 W____。",
+    "options": ["A. 大于 0", "B. 小于 0", "C. 等于 0", "D. 大于 0 或小于 0"],
+    "answer": "A",
+    "explanation": "吸热 Q > 0，温度下降 ΔU < 0，由 W = Q - ΔU > 0 可知膨胀功必大于 0。"
+  },
+  {
+    "id": 158,
+    "chapterId": "ch04",
+    "type": "choice",
+    "stem": "理想气体对外作功过程，当温度不变时，其吸热量 q____。",
+    "options": ["A. 大于 0", "B. 小于 0", "C. 等于 0", "D. 大于 0 或小于 0"],
+    "answer": "A",
+    "explanation": "温度不变 Δu = 0，对外做功 w > 0，由 q = Δu + w = w > 0 可知必为吸热。"
+  },
+  {
+    "id": 159,
+    "chapterId": "ch04",
+    "type": "short",
+    "stem": "写出理想气体熵变的计算公式（用比热容和状态参数表示），并说明在定压过程和定容过程中计算熵变的方法。",
+    "answer": "<strong>1. 定比热理想气体熵变的三种等价公式（适用于任意过程）：</strong><br>① 以 (T, v) 表示：<code>Δs = c<sub>v</sub> ln(T<sub>2</sub>/T<sub>1</sub>) + R<sub>g</sub> ln(v<sub>2</sub>/v<sub>1</sub>)</code><br>② 以 (T, p) 表示：<code>Δs = c<sub>p</sub> ln(T<sub>2</sub>/T<sub>1</sub>) - R<sub>g</sub> ln(p<sub>2</sub>/p<sub>1</sub>)</code><br>③ 以 (p, v) 表示：<code>Δs = c<sub>v</sub> ln(p<sub>2</sub>/p<sub>1</sub>) + c<sub>p</sub> ln(v<sub>2</sub>/v<sub>1</sub>)</code><br><br><strong>2. 定压过程（p<sub>2</sub> = p<sub>1</sub>）的计算方法：</strong><br>代入公式 ②（ln(p<sub>2</sub>/p<sub>1</sub>) = 0），得：<br><code>Δs<sub>p</sub> = c<sub>p</sub> ln(T<sub>2</sub>/T<sub>1</sub>) = c<sub>p</sub> ln(v<sub>2</sub>/v<sub>1</sub>)</code><br><br><strong>3. 定容过程（v<sub>2</sub> = v<sub>1</sub>）的计算方法：</strong><br>代入公式 ①（ln(v<sub>2</sub>/v<sub>1</sub>) = 0），得：<br><code>Δs<sub>v</sub> = c<sub>v</sub> ln(T<sub>2</sub>/T<sub>1</sub>) = c<sub>v</sub> ln(p<sub>2</sub>/p<sub>1</sub>)</code>",
+    "explanation": "熵是状态参数，以上公式不论过程可逆或不可逆均成立。"
+  }
+]
